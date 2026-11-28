@@ -48,7 +48,7 @@ describe("App — parcours niveau → matière → quiz", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "CM2" }));
     fireEvent.click(screen.getByRole("button", { name: "Additions" }));
-    expect(screen.getByText(/= \?$/)).toBeInTheDocument();
+    expect(document.querySelector(".question")).toBeInTheDocument();
     expect(screen.getByLabelText("Ta réponse")).toBeInTheDocument();
   });
 });

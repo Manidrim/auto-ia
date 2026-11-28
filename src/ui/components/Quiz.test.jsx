@@ -2,7 +2,12 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
-import { ADDITIONS, PERIODES, FRANCAIS, SONS_ET_SYLLABES } from "../../domain/matiere";
+import {
+  ADDITIONS,
+  PERIODES,
+  FRANCAIS,
+  SONS_ET_SYLLABES,
+} from "../../domain/matiere";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -45,7 +50,7 @@ function memoryContent() {
 const PERIODE_DATE = "Il y a plus de 2 millions d'années";
 
 function questionText() {
-  return screen.getByText(/= \?$/).textContent.replace(" = ?", "");
+  return document.querySelector(".question").textContent;
 }
 
 function answerCurrentQuestionCorrectly() {

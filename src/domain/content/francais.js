@@ -68,6 +68,9 @@ export function makeFrenchExercise(
       "ContentRepository non fourni pour les matières de français",
     );
   }
+  if (sujet !== SONS_ET_SYLLABES) {
+    throw new Error(`Sujet inconnu : ${sujet}`);
+  }
   const entries = content.listEntries(FRANCAIS, sujet);
   if (!Array.isArray(entries) || entries.length === 0) {
     throw new Error(`Aucune entrée disponible pour le sujet ${sujet}`);

@@ -7,6 +7,7 @@ import {
   HISTORY_MATIERES,
   makeHistoryExercise,
 } from "./content/histoire.js";
+import { makeFrenchExercise } from "./content/francais.js";
 
 export const ADDITIONS = "additions";
 export const SOUSTRACTIONS = "soustractions";

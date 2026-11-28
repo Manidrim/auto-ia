@@ -7,7 +7,12 @@ describe("makeFrenchExercise", () => {
       listEntries: (matiere, sujet) => {
         if (matiere === FRANCAIS && sujet === SONS_ET_SYLLABES) {
           return [
-            { mot: "chat", nbSyllabes: 1, sons: ["ch", "a", "t"], niveau: "CP" },
+            {
+              mot: "chat",
+              nbSyllabes: 1,
+              sons: ["ch", "a", "t"],
+              niveau: "CP",
+            },
           ];
         }
         throw new Error("Sujet inconnu");
@@ -61,7 +66,14 @@ describe("makeFrenchExercise", () => {
     const content = {
       listEntries: (matiere, sujet) => {
         if (matiere === FRANCAIS && sujet === SONS_ET_SYLLABES) {
-          return [{ mot: "chat", nbSyllabes: 1, sons: ["ch", "a", "t"], niveau: "CE1" }];
+          return [
+            {
+              mot: "chat",
+              nbSyllabes: 1,
+              sons: ["ch", "a", "t"],
+              niveau: "CE1",
+            },
+          ];
         }
         throw new Error("Sujet inconnu");
       },
@@ -83,12 +95,7 @@ describe("makeFrenchExercise", () => {
       listEntries: () => [],
     };
     expect(() =>
-      makeFrenchExercise(
-        "inconnu",
-        { label: "CP" },
-        Math.random,
-        content,
-      ),
+      makeFrenchExercise("inconnu", { label: "CP" }, Math.random, content),
     ).toThrow("Sujet inconnu : inconnu");
   });
 });
