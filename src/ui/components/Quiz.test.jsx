@@ -2,12 +2,7 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
-import {
-  ADDITIONS,
-  PERIODES,
-  FRANCAIS,
-  SONS_ET_SYLLABES,
-} from "../../domain/matiere";
+import { ADDITIONS, PERIODES, FRANCAIS, SYLLABES } from "../../domain/matiere";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -32,12 +27,11 @@ function memoryContent() {
           },
         ];
       }
-      if (matiere === FRANCAIS && sujet === SONS_ET_SYLLABES) {
+      if (matiere === FRANCAIS && sujet === SYLLABES) {
         return [
           {
             mot: "chat",
             nbSyllabes: 1,
-            sons: ["ch", "a", "t"],
             niveau: "CP",
           },
         ];
@@ -236,7 +230,7 @@ describe("Quiz", () => {
   it("affiche un exercice de français sur les syllabes", () => {
     render(
       <Quiz
-        matiere={SONS_ET_SYLLABES}
+        matiere={SYLLABES}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
         rand={createRand(1)}

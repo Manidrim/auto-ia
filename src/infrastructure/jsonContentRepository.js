@@ -11,7 +11,7 @@ const DEFAULT_REGISTRY = {
  * Remplacer cet adaptateur par un adaptateur API/BDD ne change rien au domaine :
  * il suffit de fournir une autre implémentation du port ContentRepository.
  *
- * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] }, francais: { sons_et_syllabes: [...] } }
+ * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] }, francais: { syllabes: [...] } }
  * @returns {import("../application/ports.js").ContentRepository}
  */
 export function createJsonContentRepository(registry = DEFAULT_REGISTRY) {

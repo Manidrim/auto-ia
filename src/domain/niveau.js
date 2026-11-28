@@ -7,7 +7,7 @@ import {
   DATES,
   EVENEMENTS,
   CARACTERISTIQUES,
-  SONS_ET_SYLLABES,
+  SYLLABES,
 } from "./matiere.js";
 
 export const NIVEAUX = {
@@ -15,7 +15,7 @@ export const NIVEAUX = {
     label: "CP",
     min: 1,
     max: 100,
-    matieres: [ADDITIONS, SOUSTRACTIONS, PERIODES, SONS_ET_SYLLABES],
+    matieres: [ADDITIONS, SOUSTRACTIONS, PERIODES, SYLLABES],
   },
   CE1: {
     label: "CE1",
@@ -27,7 +27,7 @@ export const NIVEAUX = {
       MULTIPLICATIONS,
       PERIODES,
       DATES,
-      SONS_ET_SYLLABES,
+      SYLLABES,
     ],
   },
   CE2: {
@@ -43,7 +43,7 @@ export const NIVEAUX = {
       DATES,
       EVENEMENTS,
       CARACTERISTIQUES,
-      SONS_ET_SYLLABES,
+      SYLLABES,
     ],
   },
   CM1: {
@@ -59,7 +59,7 @@ export const NIVEAUX = {
       DATES,
       EVENEMENTS,
       CARACTERISTIQUES,
-      SONS_ET_SYLLABES,
+      SYLLABES,
     ],
   },
   CM2: {
@@ -75,7 +75,7 @@ export const NIVEAUX = {
       DATES,
       EVENEMENTS,
       CARACTERISTIQUES,
-      SONS_ET_SYLLABES,
+      SYLLABES,
     ],
   },
 };

@@ -1,10 +1,10 @@
 import { randomInt } from "../random.js";
 
 export const FRANCAIS = "francais";
-export const SONS_ET_SYLLABES = "sons_et_syllabes";
+export const SYLLABES = "syllabes";
 
 export const FRENCH_MATIERES = {
-  [SONS_ET_SYLLABES]: { label: "Sons et syllabes" },
+  [SYLLABES]: { label: "Syllabes" },
 };
 
 const VALID_NIVEAUX = ["CP", "CE1", "CE2", "CM1", "CM2"];
@@ -14,7 +14,7 @@ function isValidNiveau(niveau) {
 }
 
 function validateEntry(entry, sujet) {
-  if (sujet === SONS_ET_SYLLABES) {
+  if (sujet === SYLLABES) {
     if (!entry.mot || entry.mot.trim() === "") {
       throw new Error(
         `Entrée invalide pour le sujet ${sujet} : mot est requis`,
@@ -23,11 +23,6 @@ function validateEntry(entry, sujet) {
     if (typeof entry.nbSyllabes !== "number" || entry.nbSyllabes < 1) {
       throw new Error(
         `Entrée invalide pour le sujet ${sujet} : nbSyllabes doit être un nombre >= 1`,
-      );
-    }
-    if (!entry.sons || !Array.isArray(entry.sons) || entry.sons.length === 0) {
-      throw new Error(
-        `Entrée invalide pour le sujet ${sujet} : sons doit être un tableau non vide`,
       );
     }
     if (!isValidNiveau(entry.niveau)) {
@@ -41,18 +36,16 @@ function validateEntry(entry, sujet) {
 }
 
 function entryMatchesNiveau(entry, sujet, niveauLabel) {
-  if (sujet === SONS_ET_SYLLABES) return entry.niveau === niveauLabel;
+  if (sujet === SYLLABES) return entry.niveau === niveauLabel;
   return false;
 }
 
 function toExercise(sujet, entry) {
-  if (sujet === SONS_ET_SYLLABES) {
+  if (sujet === SYLLABES) {
     return {
       instruction: "Combien de syllabes dans ce mot ?",
       question: entry.mot,
       answer: entry.nbSyllabes,
-      type: "syllabes",
-      sons: entry.sons,
     };
   }
   throw new Error(`Sujet inconnu : ${sujet}`);
@@ -69,7 +62,7 @@ export function makeFrenchExercise(
       "ContentRepository non fourni pour les matières de français",
     );
   }
-  if (sujet !== SONS_ET_SYLLABES) {
+  if (sujet !== SYLLABES) {
     throw new Error(`Sujet inconnu : ${sujet}`);
   }
   const entries = content.listEntries(FRANCAIS, sujet);

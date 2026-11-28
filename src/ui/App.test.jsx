@@ -22,7 +22,7 @@ describe("App — parcours niveau → matière → quiz", () => {
       screen.getByRole("button", { name: "Périodes historiques" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: "Sons et syllabes" }),
+      screen.getByRole("button", { name: "Syllabes" }),
     ).toBeInTheDocument();
     expect(
       screen.queryByRole("button", { name: "Dates clés" }),
@@ -37,7 +37,7 @@ describe("App — parcours niveau → matière → quiz", () => {
       screen.getByRole("button", { name: "Caractéristiques des périodes" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: "Sons et syllabes" }),
+      screen.getByRole("button", { name: "Syllabes" }),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: "Additions" }),

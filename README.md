@@ -56,6 +56,8 @@ Ces JSON sont servis via le **port `ContentRepository`** (`src/application/ports
 
 Pour ajouter une matière ou un sujet : créer le dossier/fichiers JSON sous `src/infrastructure/content/<matiere>/`, les enregistrer dans son `index.js`, puis déclarer le sujet dans `src/domain/matiere.js`.
 
+**Conformité aux programmes** : le sujet français « Syllabes » (dénombrer les syllabes d'un mot) s'appuie sur le **programme de français du cycle 2** — arrêté du 22 octobre 2024, publié au **BO n° 41 du 31 octobre 2024**, en vigueur à la rentrée 2025 : conscience phonologique et décodage (« déchiffrer des syllabes, des mots puis des phrases », CP–CE2, avec la segmentation en syllabes évaluée à l'entrée au CP) ; l'exercice est prolongé en CM1/CM2 pour le décodage des mots longs (fluence de lecture).
+
 ## Configuration requise
 
 - Secret **`MISTRAL_API_KEY`** (Settings → Secrets and variables → Actions).
