@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quelle période a vu l'apparition des premiers humains ?",
+    "answer": "Préhistoire",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quelle période a vu l'invention de l'écriture ?",
+    "answer": "Antiquité",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quelle période a vu la chute de l'Empire romain d'Occident ?",
+    "answer": "Antiquité",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quelle période a vu les grandes invasions ?",
+    "answer": "Moyen Âge",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quelle période a vu la Renaissance ?",
+    "answer": "Temps modernes",
+    "niveau": "CM2"
+  }
+]

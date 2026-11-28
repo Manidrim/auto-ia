@@ -1,0 +1,17 @@
+[
+  {
+    "question": "En quelle année a eu lieu la bataille de Marignan ?",
+    "answer": "1515",
+    "niveau": "CE2"
+  },
+  {
+    "question": "En quelle année a eu lieu la Révolution française ?",
+    "answer": "1789",
+    "niveau": "CM1"
+  },
+  {
+    "question": "En quelle année a eu lieu la chute du mur de Berlin ?",
+    "answer": "1989",
+    "niveau": "CM2"
+  }
+]

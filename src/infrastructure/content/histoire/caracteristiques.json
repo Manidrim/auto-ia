@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Quelle période est connue pour l'invention de l'écriture ?",
+    "answer": "Antiquité",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quelle période est connue pour les châteaux forts ?",
+    "answer": "Moyen Âge",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quelle période est connue pour les grandes explorations ?",
+    "answer": "Temps modernes",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quelle période est connue pour la Révolution industrielle ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM2"
+  }
+]

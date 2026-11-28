@@ -3,7 +3,6 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
 import { ADDITIONS, PERIODES } from "../../domain/matiere";
-import { HISTORY_PERIODS } from "../../domain/content/histoire";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -12,6 +11,22 @@ function memoryProgress() {
     getPoints: () => points,
     savePoints: (p) => {
       points = p;
+    },
+  };
+}
+
+function memoryContent() {
+  return {
+    listEntries: (matiere, sujet) => {
+      if (matiere === "histoire" && sujet === PERIODES) {
+        return [
+          { question: "Quelle période a vu l'apparition des premiers humains ?", answer: "Préhistoire", niveau: "CP" },
+        ];
+      }
+      if (matiere === "histoire" && sujet === ADDITIONS) {
+        return [];
+      }
+      throw new Error("Sujet inconnu");
     },
   };
 }
@@ -59,10 +74,8 @@ describe("Quiz", () => {
         progress={memoryProgress()}
       />,
     );
-    const period = HISTORY_PERIODS.find((p) => p.name === questionText());
-    expect(period).toBeDefined();
     fireEvent.change(screen.getByLabelText("Ta réponse"), {
-      target: { value: period.date },
+      target: { value: "Préhistoire" },
     });
     fireEvent.click(screen.getByRole("button", { name: "Valider" }));
     expect(screen.getByText(/Bravo/)).toBeInTheDocument();
@@ -184,5 +197,24 @@ describe("Quiz", () => {
       />,
     );
     expect(screen.getByText(/Points : 10/)).toBeInTheDocument();
+  });
+
+  it("utilise un ContentRepository injecté pour l'histoire", () => {
+    const content = memoryContent();
+    render(
+      <Quiz
+        matiere={PERIODES}
+        niveau={NIVEAUX.CP}
+        onExit={() => {}}
+        rand={createRand(3)}
+        progress={memoryProgress()}
+        content={content}
+      />,
+    );
+    fireEvent.change(screen.getByLabelText("Ta réponse"), {
+      target: { value: "Préhistoire" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
+    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
   });
 });

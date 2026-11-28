@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel événement marque le début de la Préhistoire ?",
+    "answer": "L'apparition des premiers humains",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel événement marque la fin de l'Antiquité ?",
+    "answer": "La chute de l'Empire romain d'Occident",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quel événement marque le début du Moyen Âge ?",
+    "answer": "La chute de l'Empire romain d'Occident",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel événement marque la fin du Moyen Âge ?",
+    "answer": "La prise de Constantinople",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel événement marque le début des Temps modernes ?",
+    "answer": "La Renaissance",
+    "niveau": "CM2"
+  }
+]

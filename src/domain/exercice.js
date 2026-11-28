@@ -5,6 +5,7 @@ export function makeExercise(
   matiere,
   niveau = NIVEAUX.CE2,
   rand = Math.random,
+  content = null,
 ) {
   if (!niveau.matieres.includes(matiere)) {
     throw new Error(
@@ -15,5 +16,5 @@ export function makeExercise(
   if (!subject) {
     throw new Error(`Matière inconnue : ${matiere}`);
   }
-  return subject.generate(niveau, rand);
+  return subject.generate(niveau, rand, content);
 }
