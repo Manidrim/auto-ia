@@ -25,7 +25,13 @@ export default function Quiz({
   content = defaultContent,
 }) {
   const [session, setSession] = useState(() =>
-    createSession({ matiere, niveau, rand, points: progress.getPoints(), content }),
+    createSession({
+      matiere,
+      niveau,
+      rand,
+      points: progress.getPoints(),
+      content,
+    }),
   );
   const [value, setValue] = useState("");
   const [feedback, setFeedback] = useState(null);

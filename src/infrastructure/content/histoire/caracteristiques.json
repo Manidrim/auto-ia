@@ -1,22 +1,74 @@
 [
   {
-    "question": "Quelle période est connue pour l'invention de l'écriture ?",
+    "question": "Quelle période a vu l'invention de l'écriture ?",
     "answer": "Antiquité",
-    "niveau": "CE1"
+    "niveau": "CP",
+    "periode": "Antiquité"
   },
   {
-    "question": "Quelle période est connue pour les châteaux forts ?",
+    "question": "Quelle période a vu la construction des pyramides ?",
+    "answer": "Antiquité",
+    "niveau": "CP",
+    "periode": "Antiquité"
+  },
+  {
+    "question": "Quelle période a vu la chute de l'Empire romain d'Occident ?",
     "answer": "Moyen Âge",
-    "niveau": "CE2"
+    "niveau": "CE1",
+    "periode": "Moyen Âge"
   },
   {
-    "question": "Quelle période est connue pour les grandes explorations ?",
+    "question": "Quelle période a vu la découverte de l'Amérique ?",
     "answer": "Temps modernes",
-    "niveau": "CM1"
+    "niveau": "CE1",
+    "periode": "Temps modernes"
   },
   {
-    "question": "Quelle période est connue pour la Révolution industrielle ?",
+    "question": "Quelle période a vu la Révolution française ?",
     "answer": "Époque contemporaine",
-    "niveau": "CM2"
+    "niveau": "CE2",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "question": "Quelle période a vu les châteaux forts ?",
+    "answer": "Moyen Âge",
+    "niveau": "CP",
+    "periode": "Moyen Âge"
+  },
+  {
+    "question": "Quelle période a vu les grandes explorations ?",
+    "answer": "Temps modernes",
+    "niveau": "CE1",
+    "periode": "Temps modernes"
+  },
+  {
+    "question": "Quelle période a vu les guerres mondiales ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM1",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "question": "Quelle période a vu l'industrialisation ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM1",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "question": "Quelle période a duré le plus longtemps ?",
+    "answer": "Préhistoire",
+    "niveau": "CM2",
+    "periode": "Préhistoire"
+  },
+  {
+    "question": "Quelle période a vu la fin de la monarchie absolue en France ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM2",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "question": "Quelle période a vu la construction de l'Union européenne ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM2",
+    "periode": "Époque contemporaine"
   }
 ]

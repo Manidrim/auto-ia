@@ -1,27 +1,107 @@
 [
   {
-    "question": "Quel événement marque le début de la Préhistoire ?",
-    "answer": "L'apparition des premiers humains",
-    "niveau": "CP"
+    "name": "Invention de l'écriture",
+    "date": "Vers 3300 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les humains commencent à écrire pour la première fois.",
+    "periode": "Antiquité"
   },
   {
-    "question": "Quel événement marque la fin de l'Antiquité ?",
-    "answer": "La chute de l'Empire romain d'Occident",
-    "niveau": "CE1"
+    "name": "Construction des pyramides de Gizeh",
+    "date": "Vers 2560 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les Égyptiens construisent la Grande Pyramide.",
+    "periode": "Antiquité"
   },
   {
-    "question": "Quel événement marque le début du Moyen Âge ?",
-    "answer": "La chute de l'Empire romain d'Occident",
-    "niveau": "CE2"
+    "name": "Fondation de Rome",
+    "date": "753 av. J.-C.",
+    "niveau": "CP",
+    "description": "Selon la légende, Romulus fonde Rome.",
+    "periode": "Antiquité"
   },
   {
-    "question": "Quel événement marque la fin du Moyen Âge ?",
-    "answer": "La prise de Constantinople",
-    "niveau": "CM1"
+    "name": "Bataille de Marathon",
+    "date": "490 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les Grecs battent les Perses lors d'une bataille célèbre.",
+    "periode": "Antiquité"
   },
   {
-    "question": "Quel événement marque le début des Temps modernes ?",
-    "answer": "La Renaissance",
-    "niveau": "CM2"
+    "name": "Chute de l'Empire romain d'Occident",
+    "date": "476",
+    "niveau": "CE1",
+    "description": "Fin de l'Antiquité et début du Moyen Âge.",
+    "periode": "Moyen Âge"
+  },
+  {
+    "name": "Charlemagne est couronné empereur",
+    "date": "800",
+    "niveau": "CE1",
+    "description": "Il unifie une grande partie de l'Europe.",
+    "periode": "Moyen Âge"
+  },
+  {
+    "name": "Découverte de l'Amérique par Christophe Colomb",
+    "date": "1492",
+    "niveau": "CE1",
+    "description": "Un nouveau continent est découvert.",
+    "periode": "Temps modernes"
+  },
+  {
+    "name": "Révolution française",
+    "date": "1789",
+    "niveau": "CE2",
+    "description": "Le peuple se révolte contre le roi.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Déclaration des droits de l'homme et du citoyen",
+    "date": "1789",
+    "niveau": "CE2",
+    "description": "Un texte important pour les libertés.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Napoléon devient empereur",
+    "date": "1804",
+    "niveau": "CE2",
+    "description": "Il dirige la France et fait la guerre en Europe.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Première Guerre mondiale",
+    "date": "1914-1918",
+    "niveau": "CM1",
+    "description": "Un conflit mondial entre plusieurs pays.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Seconde Guerre mondiale",
+    "date": "1939-1945",
+    "niveau": "CM1",
+    "description": "Un autre grand conflit mondial.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Débarquement en Normandie",
+    "date": "6 juin 1944",
+    "niveau": "CM2",
+    "description": "Les Alliés libèrent la France pendant la Seconde Guerre mondiale.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Fin de la Seconde Guerre mondiale en Europe",
+    "date": "8 mai 1945",
+    "niveau": "CM2",
+    "description": "L'Allemagne capitule.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Décolonisation de l'Algérie",
+    "date": "1962",
+    "niveau": "CM2",
+    "description": "L'Algérie devient indépendante après une longue guerre.",
+    "periode": "Époque contemporaine"
   }
 ]

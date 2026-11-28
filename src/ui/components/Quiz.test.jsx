@@ -20,16 +20,19 @@ function memoryContent() {
     listEntries: (matiere, sujet) => {
       if (matiere === "histoire" && sujet === PERIODES) {
         return [
-          { question: "Quelle période a vu l'apparition des premiers humains ?", answer: "Préhistoire", niveau: "CP" },
+          {
+            name: "Préhistoire",
+            date: "Il y a plus de 2 millions d'années",
+            niveaux: ["CP"],
+          },
         ];
-      }
-      if (matiere === "histoire" && sujet === ADDITIONS) {
-        return [];
       }
       throw new Error("Sujet inconnu");
     },
   };
 }
+
+const PERIODE_DATE = "Il y a plus de 2 millions d'années";
 
 function questionText() {
   return screen.getByText(/= \?$/).textContent.replace(" = ?", "");
@@ -64,7 +67,26 @@ describe("Quiz", () => {
     expect(progress.getPoints()).toBe(10);
   });
 
-  it("accepte une réponse textuelle (histoire)", () => {
+  it("accepte une réponse textuelle (histoire) via le ContentRepository injecté", () => {
+    render(
+      <Quiz
+        matiere={PERIODES}
+        niveau={NIVEAUX.CP}
+        onExit={() => {}}
+        rand={createRand(3)}
+        progress={memoryProgress()}
+        content={memoryContent()}
+      />,
+    );
+    expect(questionText()).toBe("Préhistoire");
+    fireEvent.change(screen.getByLabelText("Ta réponse"), {
+      target: { value: PERIODE_DATE },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
+    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
+  });
+
+  it("utilise l'adaptateur JSON par défaut pour l'histoire", () => {
     render(
       <Quiz
         matiere={PERIODES}
@@ -74,11 +96,8 @@ describe("Quiz", () => {
         progress={memoryProgress()}
       />,
     );
-    fireEvent.change(screen.getByLabelText("Ta réponse"), {
-      target: { value: "Préhistoire" },
-    });
-    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
-    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
+    const question = questionText();
+    expect(["Préhistoire", "Antiquité", "Moyen Âge"]).toContain(question);
   });
 
   it("signale une mauvaise réponse en affichant la bonne réponse", () => {
@@ -197,24 +216,5 @@ describe("Quiz", () => {
       />,
     );
     expect(screen.getByText(/Points : 10/)).toBeInTheDocument();
-  });
-
-  it("utilise un ContentRepository injecté pour l'histoire", () => {
-    const content = memoryContent();
-    render(
-      <Quiz
-        matiere={PERIODES}
-        niveau={NIVEAUX.CP}
-        onExit={() => {}}
-        rand={createRand(3)}
-        progress={memoryProgress()}
-        content={content}
-      />,
-    );
-    fireEvent.change(screen.getByLabelText("Ta réponse"), {
-      target: { value: "Préhistoire" },
-    });
-    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
-    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
   });
 });

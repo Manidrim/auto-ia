@@ -14,6 +14,62 @@ import { makeExercise } from "./exercice";
 import { randomInt } from "./random";
 import { createRand } from "../infrastructure/rng";
 
+function fakeContent() {
+  const periodes = [
+    {
+      name: "Préhistoire",
+      date: "Il y a plus de 2 millions d'années",
+      niveaux: ["CP", "CE1", "CE2", "CM1", "CM2"],
+    },
+  ];
+  const events = [
+    {
+      name: "Chute de l'Empire romain d'Occident",
+      date: "476",
+      niveau: "CE1",
+      description: "Fin de l'Antiquité et début du Moyen Âge.",
+      periode: "Moyen Âge",
+    },
+    {
+      name: "Révolution française",
+      date: "1789",
+      niveau: "CE2",
+      description: "Le peuple se révolte contre le roi.",
+      periode: "Époque contemporaine",
+    },
+    {
+      name: "Fin de la Seconde Guerre mondiale en Europe",
+      date: "8 mai 1945",
+      niveau: "CM2",
+      description: "L'Allemagne capitule.",
+      periode: "Époque contemporaine",
+    },
+  ];
+  const caracteristiques = [
+    {
+      question: "Quelle période a vu la Révolution française ?",
+      answer: "Époque contemporaine",
+      niveau: "CE2",
+      periode: "Époque contemporaine",
+    },
+    {
+      question: "Quelle période a duré le plus longtemps ?",
+      answer: "Préhistoire",
+      niveau: "CM2",
+      periode: "Préhistoire",
+    },
+  ];
+  return {
+    listEntries: (matiere, sujet) => {
+      if (matiere !== "histoire") throw new Error("Matière inconnue");
+      if (sujet === PERIODES) return periodes;
+      if (sujet === DATES || sujet === EVENEMENTS) return events;
+      if (sujet === CARACTERISTIQUES) return caracteristiques;
+      throw new Error("Sujet inconnu");
+    },
+  };
+}
+
 describe("randomInt", () => {
   it("reste dans les bornes", () => {
     for (let i = 0; i < 100; i++) {
@@ -144,19 +200,47 @@ describe("makeExercise", () => {
 
 describe("Histoire", () => {
   it("autorise les périodes dès le CP, les dates à partir du CE1, les événements à partir du CE2, les caractéristiques à partir du CE2", () => {
-    expect(() => makeExercise(PERIODES, NIVEAUX.CP)).not.toThrow();
-    expect(() => makeExercise(DATES, NIVEAUX.CP)).toThrow();
-    expect(() => makeExercise(EVENEMENTS, NIVEAUX.CE1)).toThrow();
-    expect(() => makeExercise(CARACTERISTIQUES, NIVEAUX.CE1)).toThrow();
-    expect(() => makeExercise(DATES, NIVEAUX.CE1)).not.toThrow();
-    expect(() => makeExercise(EVENEMENTS, NIVEAUX.CE2)).not.toThrow();
-    expect(() => makeExercise(CARACTERISTIQUES, NIVEAUX.CE2)).not.toThrow();
-    expect(() => makeExercise(EVENEMENTS, NIVEAUX.CM2)).not.toThrow();
-    expect(() => makeExercise(CARACTERISTIQUES, NIVEAUX.CM2)).not.toThrow();
+    const content = fakeContent();
+    expect(() =>
+      makeExercise(PERIODES, NIVEAUX.CP, undefined, content),
+    ).not.toThrow();
+    expect(() => makeExercise(DATES, NIVEAUX.CP, undefined, content)).toThrow();
+    expect(() =>
+      makeExercise(EVENEMENTS, NIVEAUX.CE1, undefined, content),
+    ).toThrow();
+    expect(() =>
+      makeExercise(CARACTERISTIQUES, NIVEAUX.CE1, undefined, content),
+    ).toThrow();
+    expect(() =>
+      makeExercise(DATES, NIVEAUX.CE1, undefined, content),
+    ).not.toThrow();
+    expect(() =>
+      makeExercise(EVENEMENTS, NIVEAUX.CE2, undefined, content),
+    ).not.toThrow();
+    expect(() =>
+      makeExercise(CARACTERISTIQUES, NIVEAUX.CE2, undefined, content),
+    ).not.toThrow();
+    expect(() =>
+      makeExercise(EVENEMENTS, NIVEAUX.CM2, undefined, content),
+    ).not.toThrow();
+    expect(() =>
+      makeExercise(CARACTERISTIQUES, NIVEAUX.CM2, undefined, content),
+    ).not.toThrow();
+  });
+
+  it("exige un ContentRepository pour les matières d'histoire", () => {
+    expect(() => makeExercise(PERIODES, NIVEAUX.CP)).toThrow(
+      /ContentRepository/,
+    );
   });
 
   it("génère une question et une réponse textuelles pour les périodes", () => {
-    const ex = makeExercise(PERIODES, NIVEAUX.CE2);
+    const ex = makeExercise(
+      PERIODES,
+      NIVEAUX.CE2,
+      createRand(1),
+      fakeContent(),
+    );
     expect(typeof ex.question).toBe("string");
     expect(typeof ex.answer).toBe("string");
     expect(ex.question.length).toBeGreaterThan(0);
@@ -164,7 +248,7 @@ describe("Histoire", () => {
   });
 
   it("génère une question et une réponse textuelles pour les dates", () => {
-    const ex = makeExercise(DATES, NIVEAUX.CE2);
+    const ex = makeExercise(DATES, NIVEAUX.CE2, createRand(1), fakeContent());
     expect(typeof ex.question).toBe("string");
     expect(typeof ex.answer).toBe("string");
     expect(ex.question.length).toBeGreaterThan(0);
@@ -172,7 +256,12 @@ describe("Histoire", () => {
   });
 
   it("génère une question et une réponse textuelles pour les événements", () => {
-    const ex = makeExercise(EVENEMENTS, NIVEAUX.CE2);
+    const ex = makeExercise(
+      EVENEMENTS,
+      NIVEAUX.CE2,
+      createRand(1),
+      fakeContent(),
+    );
     expect(typeof ex.question).toBe("string");
     expect(typeof ex.answer).toBe("string");
     expect(ex.question.length).toBeGreaterThan(0);
@@ -180,10 +269,50 @@ describe("Histoire", () => {
   });
 
   it("génère une question et une réponse textuelles pour les caractéristiques", () => {
-    const ex = makeExercise(CARACTERISTIQUES, NIVEAUX.CE2);
+    const ex = makeExercise(
+      CARACTERISTIQUES,
+      NIVEAUX.CE2,
+      createRand(1),
+      fakeContent(),
+    );
     expect(typeof ex.question).toBe("string");
     expect(typeof ex.answer).toBe("string");
     expect(ex.question.length).toBeGreaterThan(0);
     expect(ex.answer.length).toBeGreaterThan(0);
+  });
+
+  it("rejette une entrée invalide (champ requis manquant)", () => {
+    const badContent = {
+      listEntries: () => [{ question: "Q ?", niveau: "CE2" }],
+    };
+    expect(() =>
+      makeExercise(CARACTERISTIQUES, NIVEAUX.CE2, createRand(1), badContent),
+    ).toThrow(/invalide/i);
+  });
+
+  it("rejette une entrée avec un niveau invalide", () => {
+    const badContent = {
+      listEntries: () => [{ name: "X", date: "Y", niveaux: ["CP", "L2"] }],
+    };
+    expect(() =>
+      makeExercise(PERIODES, NIVEAUX.CP, createRand(1), badContent),
+    ).toThrow(/invalide/i);
+  });
+
+  it("rejette un sujet sans entrée pour le niveau demandé", () => {
+    const content = {
+      listEntries: () => [
+        {
+          name: "Événement",
+          date: "2000",
+          niveau: "CE1",
+          description: "desc",
+          periode: "Antiquité",
+        },
+      ],
+    };
+    expect(() =>
+      makeExercise(DATES, NIVEAUX.CE2, createRand(1), content),
+    ).toThrow(/CE2/);
   });
 });

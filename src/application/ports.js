@@ -11,7 +11,8 @@
 /**
  * Port : accès au contenu pédagogique (questions/réponses) par matière et sujet.
  * Le domaine/application ne dépendent que de ce contrat ;
- * l'implémentation concrète vit dans src/infrastructure/.
+ * l'implémentation concrète vit dans src/infrastructure/
+ * (JSON embarqués aujourd'hui, API/BDD demain).
  *
  * @typedef {Object} ContentRepository
  * @property {(matiere: string, sujet: string) => Array<object>} listEntries - entrées brutes d'un sujet (matiere, sujet)

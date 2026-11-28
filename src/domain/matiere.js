@@ -55,18 +55,22 @@ export const MATIERES = {
   },
   [PERIODES]: {
     label: HISTORY_MATIERES[PERIODES].label,
-    generate: (niveau, rand, content) => makeHistoryExercise(PERIODES, niveau, rand, content),
+    generate: (niveau, rand, content) =>
+      makeHistoryExercise(PERIODES, niveau, rand, content),
   },
   [DATES]: {
     label: HISTORY_MATIERES[DATES].label,
-    generate: (niveau, rand, content) => makeHistoryExercise(DATES, niveau, rand, content),
+    generate: (niveau, rand, content) =>
+      makeHistoryExercise(DATES, niveau, rand, content),
   },
   [EVENEMENTS]: {
     label: HISTORY_MATIERES[EVENEMENTS].label,
-    generate: (niveau, rand, content) => makeHistoryExercise(EVENEMENTS, niveau, rand, content),
+    generate: (niveau, rand, content) =>
+      makeHistoryExercise(EVENEMENTS, niveau, rand, content),
   },
   [CARACTERISTIQUES]: {
     label: HISTORY_MATIERES[CARACTERISTIQUES].label,
-    generate: (niveau, rand, content) => makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
+    generate: (niveau, rand, content) =>
+      makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
   },
 };

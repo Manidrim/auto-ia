@@ -1,24 +1,36 @@
-import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect } from "vitest";
 import { createJsonContentRepository } from "./jsonContentRepository";
 
 describe("createJsonContentRepository", () => {
-  it("liste les entrées d'un sujet d'histoire", async () => {
+  it("liste les entrées d'un sujet d'histoire", () => {
     const repo = createJsonContentRepository();
-    const entries = await repo.listEntries("histoire", "periodes");
+    const entries = repo.listEntries("histoire", "periodes");
     expect(Array.isArray(entries)).toBe(true);
     expect(entries.length).toBeGreaterThan(0);
-    expect(entries[0]).toHaveProperty("question");
-    expect(entries[0]).toHaveProperty("answer");
-    expect(entries[0]).toHaveProperty("niveau");
+    expect(entries[0]).toHaveProperty("name");
+    expect(entries[0]).toHaveProperty("date");
+    expect(entries[0]).toHaveProperty("niveaux");
   });
 
-  it("lève une erreur pour un sujet inconnu", async () => {
-    const repo = createJsonContentRepository();
-    await expect(repo.listEntries("histoire", "inconnu")).rejects.toThrow();
+  it("accepte un registre injecté", () => {
+    const registry = {
+      histoire: {
+        periodes: [
+          { name: "Préhistoire", date: "très longtemps", niveaux: ["CP"] },
+        ],
+      },
+    };
+    const repo = createJsonContentRepository(registry);
+    expect(repo.listEntries("histoire", "periodes")).toHaveLength(1);
   });
 
-  it("lève une erreur pour une matière inconnue", async () => {
+  it("lève une erreur pour un sujet inconnu", () => {
     const repo = createJsonContentRepository();
-    await expect(repo.listEntries("inconnue", "periodes")).rejects.toThrow();
+    expect(() => repo.listEntries("histoire", "inconnu")).toThrow();
+  });
+
+  it("lève une erreur pour une matière inconnue", () => {
+    const repo = createJsonContentRepository();
+    expect(() => repo.listEntries("inconnue", "periodes")).toThrow();
   });
 });

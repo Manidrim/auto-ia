@@ -23,6 +23,7 @@ export function createSession({
     matiere,
     niveau,
     rand,
+    content,
     total,
     points,
     count: 0,
@@ -54,7 +55,12 @@ export function nextQuestion(session) {
     lastResult: null,
     exercise:
       count < session.total
-        ? makeExercise(session.matiere, session.niveau, session.rand, session.content)
+        ? makeExercise(
+            session.matiere,
+            session.niveau,
+            session.rand,
+            session.content,
+          )
         : session.exercise,
   };
 }

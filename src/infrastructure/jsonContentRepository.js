@@ -1,19 +1,25 @@
+import { HISTORY_REGISTRY } from "./content/histoire/index.js";
+
+const DEFAULT_REGISTRY = {
+  histoire: HISTORY_REGISTRY,
+};
+
 /**
- * Adaptateur : lit les fichiers JSON par matière et sujet.
- * @param {Object} registry - Registre des matières (ex: { histoire: { periodes: [...], dates: [...] } })
+ * Adaptateur : lit les fichiers JSON embarqués, organisés par matière et sujet.
+ * Remplacer cet adaptateur par un adaptateur API/BDD ne change rien au domaine :
+ * il suffit de fournir une autre implémentation du port ContentRepository.
+ *
+ * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] } }
  * @returns {import("../application/ports.js").ContentRepository}
  */
-export function createJsonContentRepository(registry = null) {
-  const defaultRegistry = registry || import("./content/histoire/index.js").then((m) => ({
-    histoire: m.HISTORY_REGISTRY,
-  }));
-
+export function createJsonContentRepository(registry = DEFAULT_REGISTRY) {
   return {
-    async listEntries(matiere, sujet) {
-      const reg = await defaultRegistry;
-      const entries = reg[matiere]?.[sujet];
+    listEntries(matiere, sujet) {
+      const entries = registry[matiere]?.[sujet];
       if (!entries) {
-        throw new Error(`Aucune entrée disponible pour la matière ${matiere} et le sujet ${sujet}`);
+        throw new Error(
+          `Aucune entrée pour la matière ${matiere} et le sujet ${sujet}`,
+        );
       }
       return entries;
     },
