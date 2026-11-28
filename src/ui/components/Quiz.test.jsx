@@ -3,7 +3,6 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
 import { ADDITIONS, PERIODES } from "../../domain/matiere";
-import { HISTORY_PERIODS } from "../../domain/content/histoire";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -15,6 +14,25 @@ function memoryProgress() {
     },
   };
 }
+
+function memoryContent() {
+  return {
+    listEntries: (matiere, sujet) => {
+      if (matiere === "histoire" && sujet === PERIODES) {
+        return [
+          {
+            name: "Préhistoire",
+            date: "Il y a plus de 2 millions d'années",
+            niveaux: ["CP"],
+          },
+        ];
+      }
+      throw new Error("Sujet inconnu");
+    },
+  };
+}
+
+const PERIODE_DATE = "Il y a plus de 2 millions d'années";
 
 function questionText() {
   return screen.getByText(/= \?$/).textContent.replace(" = ?", "");
@@ -49,7 +67,26 @@ describe("Quiz", () => {
     expect(progress.getPoints()).toBe(10);
   });
 
-  it("accepte une réponse textuelle (histoire)", () => {
+  it("accepte une réponse textuelle (histoire) via le ContentRepository injecté", () => {
+    render(
+      <Quiz
+        matiere={PERIODES}
+        niveau={NIVEAUX.CP}
+        onExit={() => {}}
+        rand={createRand(3)}
+        progress={memoryProgress()}
+        content={memoryContent()}
+      />,
+    );
+    expect(questionText()).toBe("Préhistoire");
+    fireEvent.change(screen.getByLabelText("Ta réponse"), {
+      target: { value: PERIODE_DATE },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
+    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
+  });
+
+  it("utilise l'adaptateur JSON par défaut pour l'histoire", () => {
     render(
       <Quiz
         matiere={PERIODES}
@@ -59,13 +96,8 @@ describe("Quiz", () => {
         progress={memoryProgress()}
       />,
     );
-    const period = HISTORY_PERIODS.find((p) => p.name === questionText());
-    expect(period).toBeDefined();
-    fireEvent.change(screen.getByLabelText("Ta réponse"), {
-      target: { value: period.date },
-    });
-    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
-    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
+    const question = questionText();
+    expect(["Préhistoire", "Antiquité", "Moyen Âge"]).toContain(question);
   });
 
   it("signale une mauvaise réponse en affichant la bonne réponse", () => {

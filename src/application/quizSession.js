@@ -17,18 +17,20 @@ export function createSession({
   rand = Math.random,
   total = TOTAL_QUESTIONS,
   points = 0,
+  content = null,
 }) {
   return {
     matiere,
     niveau,
     rand,
+    content,
     total,
     points,
     count: 0,
     score: 0,
     answers: [],
     lastResult: null,
-    exercise: makeExercise(matiere, niveau, rand),
+    exercise: makeExercise(matiere, niveau, rand, content),
   };
 }
 
@@ -53,7 +55,12 @@ export function nextQuestion(session) {
     lastResult: null,
     exercise:
       count < session.total
-        ? makeExercise(session.matiere, session.niveau, session.rand)
+        ? makeExercise(
+            session.matiere,
+            session.niveau,
+            session.rand,
+            session.content,
+          )
         : session.exercise,
   };
 }

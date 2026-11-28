@@ -1,4 +1,4 @@
-# Auto-IA 🤖🧮
+# Auto-IA 🧠🧪
 
 Projet qui **s'auto-alimente** : l'IA propose, tu valides, l'IA code, la CI vérifie, et une nouvelle issue naît à chaque merge.
 
@@ -30,10 +30,31 @@ npm run build
 
 ## Architecture (hexagonale light)
 
-- `src/domain/` — cœur métier **pur** (aucun import React/DOM/localStorage) : `niveau.js`, `matiere.js` (registre des matières), `exercice.js`, `random.js`, `content/` (données pédagogiques). Le générateur de hasard est injecté (`rand`), ce qui rend les tests déterministes.
-- `src/application/` — cas d'usage : `quizSession.js` (session, scoring), `ports.js` (contrat `ProgressRepository`).
-- `src/infrastructure/` — adaptateurs : `rng.js` (rand seedable), `localStorageProgress.js` (implémente le port).
+- `src/domain/` — cœur métier **pur** (aucun import React/DOM/localStorage) : `niveau.js`, `matiere.js` (registre des matières), `exercice.js`, `random.js`, `content/` (logique des matières à contenu, ex. `histoire.js`). Le générateur de hasard est injecté (`rand`), ce qui rend les tests déterministes.
+- `src/application/` — cas d'usage : `quizSession.js` (session, scoring), `ports.js` (contrats `ProgressRepository` et `ContentRepository`).
+- `src/infrastructure/` — adaptateurs : `rng.js` (rand seedable), `localStorageProgress.js` (implémente `ProgressRepository`), `jsonContentRepository.js` (implémente `ContentRepository` depuis les JSON), `content/` (données embarquées).
 - `src/ui/` — adaptateur pilotant (React) : `App.jsx`, `components/Quiz.jsx`.
+
+## Contenu pédagogique (JSON par matière et sujet)
+
+Les questions/réponses des matières « à contenu » (histoire, puis géographie, sciences, français…) vivent dans des **fichiers JSON** organisés par matière et par sujet :
+
+```
+src/infrastructure/content/<matiere>/<sujet>.json   # un fichier JSON par sujet
+src/infrastructure/content/<matiere>/index.js        # registre des sujets de la matière
+```
+
+Exemple : `src/infrastructure/content/histoire/` contient `periodes.json`, `dates.json`, `evenements.json`, `caracteristiques.json`.
+
+Ces JSON sont servis via le **port `ContentRepository`** (`src/application/ports.js`) :
+
+- `listEntries(matiere, sujet)` renvoie les entrées brutes d'un sujet (contrat synchrone) ;
+- l'adaptateur par défaut est `createJsonContentRepository()` (`src/infrastructure/jsonContentRepository.js`), injecté dans `Quiz.jsx` (`content = createJsonContentRepository()`), comme `defaultProgress` ;
+- le domaine reste pur : il reçoit le repository injecté (`makeExercise(matiere, niveau, rand, content)`) et garde le filtrage par niveau + le tirage aléatoire.
+
+**Passer à une base de données plus tard** : écrire un nouvel adaptateur, ex. `createApiContentRepository(baseUrl)`, conforme au même port, et l'injecter à la place de l'adaptateur JSON — aucun changement dans le domaine ni l'application.
+
+Pour ajouter une matière ou un sujet : créer le dossier/fichiers JSON sous `src/infrastructure/content/<matiere>/`, les enregistrer dans son `index.js`, puis déclarer le sujet dans `src/domain/matiere.js`.
 
 ## Configuration requise
 

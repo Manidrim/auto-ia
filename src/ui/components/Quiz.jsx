@@ -8,11 +8,13 @@ import {
   nextQuestion,
 } from "../../application/quizSession";
 import { createLocalStorageProgress } from "../../infrastructure/localStorageProgress";
+import { createJsonContentRepository } from "../../infrastructure/jsonContentRepository";
 
 const CONFIRMATION_MESSAGE =
   "Toutes tes réponses seront perdues. Es-tu sûr de vouloir annuler ?";
 
 const defaultProgress = createLocalStorageProgress();
+const defaultContent = createJsonContentRepository();
 
 export default function Quiz({
   matiere,
@@ -20,9 +22,16 @@ export default function Quiz({
   onExit,
   rand = Math.random,
   progress = defaultProgress,
+  content = defaultContent,
 }) {
   const [session, setSession] = useState(() =>
-    createSession({ matiere, niveau, rand, points: progress.getPoints() }),
+    createSession({
+      matiere,
+      niveau,
+      rand,
+      points: progress.getPoints(),
+      content,
+    }),
   );
   const [value, setValue] = useState("");
   const [feedback, setFeedback] = useState(null);
