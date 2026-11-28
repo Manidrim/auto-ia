@@ -244,6 +244,9 @@ describe("Quiz", () => {
         content={memoryContent()}
       />,
     );
+    expect(
+      screen.getByText("Combien de syllabes dans ce mot ?"),
+    ).toBeInTheDocument();
     expect(screen.getByText("chat")).toBeInTheDocument();
     fireEvent.change(screen.getByLabelText("Ta réponse"), {
       target: { value: "1" },

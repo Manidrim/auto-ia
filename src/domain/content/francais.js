@@ -48,6 +48,7 @@ function entryMatchesNiveau(entry, sujet, niveauLabel) {
 function toExercise(sujet, entry) {
   if (sujet === SONS_ET_SYLLABES) {
     return {
+      instruction: "Combien de syllabes dans ce mot ?",
       question: entry.mot,
       answer: entry.nbSyllabes,
       type: "syllabes",

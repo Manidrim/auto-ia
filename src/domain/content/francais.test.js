@@ -25,6 +25,7 @@ describe("makeFrenchExercise", () => {
       content,
     );
     expect(exercise).toEqual({
+      instruction: "Combien de syllabes dans ce mot ?",
       question: "chat",
       answer: 1,
       type: "syllabes",
@@ -55,6 +56,7 @@ describe("makeFrenchExercise", () => {
       content,
     );
     expect(exercise).toEqual({
+      instruction: "Combien de syllabes dans ce mot ?",
       question: "champignon",
       answer: 3,
       type: "syllabes",
