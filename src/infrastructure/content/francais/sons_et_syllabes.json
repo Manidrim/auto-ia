@@ -1,0 +1,152 @@
+[
+  {
+    "mot": "chat",
+    "nbSyllabes": 1,
+    "sons": ["ch", "a", "t"],
+    "niveau": "CP"
+  },
+  {
+    "mot": "maison",
+    "nbSyllabes": 2,
+    "sons": ["m", "è", "z", "o", "n"],
+    "niveau": "CP"
+  },
+  {
+    "mot": "lapin",
+    "nbSyllabes": 2,
+    "sons": ["l", "a", "p", "in"],
+    "niveau": "CP"
+  },
+  {
+    "mot": "papa",
+    "nbSyllabes": 2,
+    "sons": ["p", "a", "p", "a"],
+    "niveau": "CP"
+  },
+  {
+    "mot": "maman",
+    "nbSyllabes": 2,
+    "sons": ["m", "a", "m", "an"],
+    "niveau": "CP"
+  },
+  {
+    "mot": "table",
+    "nbSyllabes": 2,
+    "sons": ["t", "a", "bl", "e"],
+    "niveau": "CE1"
+  },
+  {
+    "mot": "chapeau",
+    "nbSyllabes": 2,
+    "sons": ["ch", "a", "p", "o"],
+    "niveau": "CE1"
+  },
+  {
+    "mot": "lune",
+    "nbSyllabes": 1,
+    "sons": ["l", "u", "n", "e"],
+    "niveau": "CE1"
+  },
+  {
+    "mot": "école",
+    "nbSyllabes": 2,
+    "sons": ["é", "c", "o", "l", "e"],
+    "niveau": "CE1"
+  },
+  {
+    "mot": "arbre",
+    "nbSyllabes": 2,
+    "sons": ["ar", "br", "e"],
+    "niveau": "CE1"
+  },
+  {
+    "mot": "champignon",
+    "nbSyllabes": 3,
+    "sons": ["ch", "an", "i", "gn", "on"],
+    "niveau": "CE2"
+  },
+  {
+    "mot": "ordinateur",
+    "nbSyllabes": 4,
+    "sons": ["or", "di", "na", "teur"],
+    "niveau": "CE2"
+  },
+  {
+    "mot": "éléphant",
+    "nbSyllabes": 3,
+    "sons": ["é", "l", "é", "phan", "t"],
+    "niveau": "CE2"
+  },
+  {
+    "mot": "girafe",
+    "nbSyllabes": 2,
+    "sons": ["gi", "ra", "fe"],
+    "niveau": "CE2"
+  },
+  {
+    "mot": "parapluie",
+    "nbSyllabes": 3,
+    "sons": ["pa", "ra", "plu", "ie"],
+    "niveau": "CE2"
+  },
+  {
+    "mot": "sauterelle",
+    "nbSyllabes": 4,
+    "sons": ["sau", "te", "rel", "le"],
+    "niveau": "CM1"
+  },
+  {
+    "mot": "bibliothèque",
+    "nbSyllabes": 5,
+    "sons": ["bi", "bli", "o", "thè", "que"],
+    "niveau": "CM1"
+  },
+  {
+    "mot": "magnétoscope",
+    "nbSyllabes": 5,
+    "sons": ["mag", "né", "to", "scope"],
+    "niveau": "CM1"
+  },
+  {
+    "mot": "télévision",
+    "nbSyllabes": 4,
+    "sons": ["té", "lé", "vi", "sion"],
+    "niveau": "CM1"
+  },
+  {
+    "mot": "ordinateur",
+    "nbSyllabes": 4,
+    "sons": ["or", "di", "na", "teur"],
+    "niveau": "CM1"
+  },
+  {
+    "mot": "interdiction",
+    "nbSyllabes": 5,
+    "sons": ["in", "ter", "di", "ction"],
+    "niveau": "CM2"
+  },
+  {
+    "mot": "phénomène",
+    "nbSyllabes": 4,
+    "sons": ["phé", "no", "mè", "ne"],
+    "niveau": "CM2"
+  },
+  {
+    "mot": "encyclopédie",
+    "nbSyllabes": 6,
+    "sons": ["en", "cy", "clo", "pé", "die"],
+    "niveau": "CM2"
+  },
+  {
+    "mot": "synchronisation",
+    "nbSyllabes": 7,
+    "sons": ["syn", "chro", "ni", "sa", "tion"],
+    "niveau": "CM2"
+  },
+  {
+    "mot": "extraordinaire",
+    "nbSyllabes": 6,
+    "sons": ["ex", "tra", "or", "di", "nai", "re"],
+    "niveau": "CM2"
+  }
+]

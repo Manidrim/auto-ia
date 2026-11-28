@@ -14,12 +14,15 @@ describe("App — parcours niveau → matière → quiz", () => {
     }
   });
 
-  it("affiche les matières du niveau choisi, dont l'histoire selon le niveau", () => {
+  it("affiche les matières du niveau choisi, dont l'histoire et le français selon le niveau", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "CP" }));
     expect(screen.getByText(/Niveau :/)).toHaveTextContent("CP");
     expect(
       screen.getByRole("button", { name: "Périodes historiques" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Sons et syllabes" }),
     ).toBeInTheDocument();
     expect(
       screen.queryByRole("button", { name: "Dates clés" }),
@@ -32,6 +35,9 @@ describe("App — parcours niveau → matière → quiz", () => {
     ).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: "Caractéristiques des périodes" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Sons et syllabes" }),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("button", { name: "Additions" }),

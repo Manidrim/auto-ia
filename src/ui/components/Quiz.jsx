@@ -109,7 +109,7 @@ export default function Quiz({
           {count + 1} / {TOTAL_QUESTIONS}
         </span>
       </div>
-      <p className="question">{exercise.question} = ?</p>
+      <p className="question">{exercise.question}</p>
       {feedback === null ? (
         <form onSubmit={submit}>
           <input

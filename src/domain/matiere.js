@@ -12,6 +12,8 @@ export const ADDITIONS = "additions";
 export const SOUSTRACTIONS = "soustractions";
 export const MULTIPLICATIONS = "multiplications";
 export const DIVISIONS = "divisions";
+export const FRANCAIS = "francais";
+export const SONS_ET_SYLLABES = "sons_et_syllabes";
 
 export { PERIODES, DATES, EVENEMENTS, CARACTERISTIQUES };
 
@@ -72,5 +74,10 @@ export const MATIERES = {
     label: HISTORY_MATIERES[CARACTERISTIQUES].label,
     generate: (niveau, rand, content) =>
       makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
+  },
+  [SONS_ET_SYLLABES]: {
+    label: "Sons et syllabes",
+    generate: (niveau, rand, content) =>
+      makeFrenchExercise(SONS_ET_SYLLABES, niveau, rand, content),
   },
 };
