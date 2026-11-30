@@ -77,7 +77,7 @@ export const MATIERES = {
       makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
   },
   [SYLLABES]: {
-    label: "Syllabes",
+    label: "Syllabes (oral)",
     generate: (niveau, rand, content) =>
       makeFrenchExercise(SYLLABES, niveau, rand, content),
   },

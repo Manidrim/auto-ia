@@ -4,7 +4,7 @@ export const FRANCAIS = "francais";
 export const SYLLABES = "syllabes";
 
 export const FRENCH_MATIERES = {
-  [SYLLABES]: { label: "Syllabes" },
+  [SYLLABES]: { label: "Syllabes (oral)" },
 };
 
 const VALID_NIVEAUX = ["CP", "CE1", "CE2", "CM1", "CM2"];
@@ -43,7 +43,7 @@ function entryMatchesNiveau(entry, sujet, niveauLabel) {
 function toExercise(sujet, entry) {
   if (sujet === SYLLABES) {
     return {
-      instruction: "Combien de syllabes dans ce mot ?",
+      instruction: "Combien de syllabes à l'oral dans ce mot ?",
       question: entry.mot,
       answer: entry.nbSyllabes,
     };

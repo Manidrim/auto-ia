@@ -239,7 +239,7 @@ describe("Quiz", () => {
       />,
     );
     expect(
-      screen.getByText("Combien de syllabes dans ce mot ?"),
+      screen.getByText("Combien de syllabes à l'oral dans ce mot ?"),
     ).toBeInTheDocument();
     expect(screen.getByText("chat")).toBeInTheDocument();
     fireEvent.change(screen.getByLabelText("Ta réponse"), {
