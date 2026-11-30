@@ -7,11 +7,14 @@ import {
   HISTORY_MATIERES,
   makeHistoryExercise,
 } from "./content/histoire.js";
+import { makeFrenchExercise } from "./content/francais.js";
 
 export const ADDITIONS = "additions";
 export const SOUSTRACTIONS = "soustractions";
 export const MULTIPLICATIONS = "multiplications";
 export const DIVISIONS = "divisions";
+export const FRANCAIS = "francais";
+export const SYLLABES = "syllabes";
 
 export { PERIODES, DATES, EVENEMENTS, CARACTERISTIQUES };
 
@@ -72,5 +75,10 @@ export const MATIERES = {
     label: HISTORY_MATIERES[CARACTERISTIQUES].label,
     generate: (niveau, rand, content) =>
       makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
+  },
+  [SYLLABES]: {
+    label: "Syllabes (oral)",
+    generate: (niveau, rand, content) =>
+      makeFrenchExercise(SYLLABES, niveau, rand, content),
   },
 };

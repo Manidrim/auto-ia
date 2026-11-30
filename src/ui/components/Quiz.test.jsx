@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
-import { ADDITIONS, PERIODES } from "../../domain/matiere";
+import { ADDITIONS, PERIODES, FRANCAIS, SYLLABES } from "../../domain/matiere";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -27,6 +27,15 @@ function memoryContent() {
           },
         ];
       }
+      if (matiere === FRANCAIS && sujet === SYLLABES) {
+        return [
+          {
+            mot: "chat",
+            nbSyllabes: 1,
+            niveau: "CP",
+          },
+        ];
+      }
       throw new Error("Sujet inconnu");
     },
   };
@@ -35,7 +44,7 @@ function memoryContent() {
 const PERIODE_DATE = "Il y a plus de 2 millions d'années";
 
 function questionText() {
-  return screen.getByText(/= \?$/).textContent.replace(" = ?", "");
+  return document.querySelector(".question").textContent;
 }
 
 function answerCurrentQuestionCorrectly() {
@@ -216,5 +225,27 @@ describe("Quiz", () => {
       />,
     );
     expect(screen.getByText(/Points : 10/)).toBeInTheDocument();
+  });
+
+  it("affiche un exercice de français sur les syllabes", () => {
+    render(
+      <Quiz
+        matiere={SYLLABES}
+        niveau={NIVEAUX.CP}
+        onExit={() => {}}
+        rand={createRand(1)}
+        progress={memoryProgress()}
+        content={memoryContent()}
+      />,
+    );
+    expect(
+      screen.getByText("Combien de syllabes à l'oral dans ce mot ?"),
+    ).toBeInTheDocument();
+    expect(screen.getByText("chat")).toBeInTheDocument();
+    fireEvent.change(screen.getByLabelText("Ta réponse"), {
+      target: { value: "1" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Valider" }));
+    expect(screen.getByText(/Bravo/)).toBeInTheDocument();
   });
 });

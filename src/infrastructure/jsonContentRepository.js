@@ -1,7 +1,9 @@
 import { HISTORY_REGISTRY } from "./content/histoire/index.js";
+import { FRENCH_REGISTRY } from "./content/francais/index.js";
 
 const DEFAULT_REGISTRY = {
   histoire: HISTORY_REGISTRY,
+  francais: FRENCH_REGISTRY,
 };
 
 /**
@@ -9,7 +11,7 @@ const DEFAULT_REGISTRY = {
  * Remplacer cet adaptateur par un adaptateur API/BDD ne change rien au domaine :
  * il suffit de fournir une autre implémentation du port ContentRepository.
  *
- * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] } }
+ * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] }, francais: { syllabes: [...] } }
  * @returns {import("../application/ports.js").ContentRepository}
  */
 export function createJsonContentRepository(registry = DEFAULT_REGISTRY) {
