@@ -8,6 +8,13 @@ import {
   makeHistoryExercise,
 } from "./content/histoire.js";
 import { makeFrenchExercise } from "./content/francais.js";
+import {
+  CONTINENTS_OCEANS,
+  REPERES_GEOGRAPHIQUES,
+  LECTURE_CARTE,
+  GEOGRAPHY_MATIERES,
+  makeGeographyExercise,
+} from "./content/geographie.js";
 
 export const ADDITIONS = "additions";
 export const SOUSTRACTIONS = "soustractions";
@@ -17,6 +24,7 @@ export const FRANCAIS = "francais";
 export const SYLLABES = "syllabes";
 
 export { PERIODES, DATES, EVENEMENTS, CARACTERISTIQUES };
+export { CONTINENTS_OCEANS, REPERES_GEOGRAPHIQUES, LECTURE_CARTE };
 
 export const MATIERES = {
   [ADDITIONS]: {
@@ -80,5 +88,20 @@ export const MATIERES = {
     label: "Syllabes (oral)",
     generate: (niveau, rand, content) =>
       makeFrenchExercise(SYLLABES, niveau, rand, content),
+  },
+  [CONTINENTS_OCEANS]: {
+    label: GEOGRAPHY_MATIERES[CONTINENTS_OCEANS].label,
+    generate: (niveau, rand, content) =>
+      makeGeographyExercise(CONTINENTS_OCEANS, niveau, rand, content),
+  },
+  [REPERES_GEOGRAPHIQUES]: {
+    label: GEOGRAPHY_MATIERES[REPERES_GEOGRAPHIQUES].label,
+    generate: (niveau, rand, content) =>
+      makeGeographyExercise(REPERES_GEOGRAPHIQUES, niveau, rand, content),
+  },
+  [LECTURE_CARTE]: {
+    label: GEOGRAPHY_MATIERES[LECTURE_CARTE].label,
+    generate: (niveau, rand, content) =>
+      makeGeographyExercise(LECTURE_CARTE, niveau, rand, content),
   },
 };

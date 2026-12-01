@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Afrique",
+    "description": "Le continent traversé par l'équateur, avec le désert du Sahara.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Europe",
+    "description": "Le continent où se situe la France, bordé par l'océan Atlantique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Asie",
+    "description": "Le plus grand continent, avec l'Himalaya.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Nord",
+    "description": "Le continent avec le Canada, les États-Unis et le Mexique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Sud",
+    "description": "Le continent avec la forêt amazonienne.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Antarctique",
+    "description": "Le continent glacé au pôle Sud.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Arctique",
+    "description": "L'océan autour du pôle Nord.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Atlantique",
+    "description": "Le deuxième plus grand océan, entre l'Europe et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Pacifique",
+    "description": "Le plus grand océan, bordant l'Asie et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Indien",
+    "description": "L'océan entre l'Afrique, l'Asie et l'Australie.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Austral",
+    "description": "L'océan qui entoure l'Antarctique.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  }
+]

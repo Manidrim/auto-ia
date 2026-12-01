@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Dans quel hémisphère se trouve l'Australie ?",
+    "answer": "hémisphère Sud",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Dans quel hémisphère se situe la France ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quelle ligne imaginaire partage la Terre en deux parties égales ?",
+    "answer": "équateur",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Comment s'appelle l'extrémité nord de l'axe de rotation de la Terre ?",
+    "answer": "pôle Nord",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Comment s'appelle l'extrémité sud de l'axe de rotation de la Terre ?",
+    "answer": "pôle Sud",
+    "niveau": "CE2"
+  }
+]

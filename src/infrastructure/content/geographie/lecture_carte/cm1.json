@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Quel océan se trouve entre l'Europe et l'Amérique du Nord ?",
+    "answer": "océan Atlantique",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel continent se trouve à l'est de l'Europe ?",
+    "answer": "Asie",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Dans quel hémisphère se situe l'Antarctique ?",
+    "answer": "hémisphère Sud",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel océan borde l'Australie à l'ouest ?",
+    "answer": "océan Indien",
+    "niveau": "CM1"
+  }
+]

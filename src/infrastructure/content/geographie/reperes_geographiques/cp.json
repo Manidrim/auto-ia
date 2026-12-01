@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Comment s'appelle la ligne imaginaire qui partage la Terre en deux hémisphères Nord et Sud ?",
+    "answer": "équateur",
+    "niveau": "CP"
+  },
+  {
+    "question": "Comment s'appelle le point le plus au nord de la Terre ?",
+    "answer": "pôle Nord",
+    "niveau": "CP"
+  },
+  {
+    "question": "Comment s'appelle le point le plus au sud de la Terre ?",
+    "answer": "pôle Sud",
+    "niveau": "CP"
+  }
+]
