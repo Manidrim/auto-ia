@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel océan se trouve à l'est de l'Asie ?",
+    "answer": "océan Pacifique",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Dans quel hémisphère se situe le pôle Nord ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel continent est séparé de l'Afrique par la mer Méditerranée ?",
+    "answer": "Europe",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel océan se trouve entre l'Amérique du Sud et l'Afrique ?",
+    "answer": "océan Atlantique",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Dans quel hémisphère se situe le Brésil ?",
+    "answer": "hémisphère Sud",
+    "niveau": "CM2"
+  }
+]

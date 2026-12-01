@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Sur une carte, dans quelle direction se trouve le nord en haut ?",
+    "answer": "en haut",
+    "niveau": "CP"
+  },
+  {
+    "question": "Sur une carte, quelle couleur représente souvent la mer ?",
+    "answer": "bleu",
+    "niveau": "CP"
+  },
+  {
+    "question": "Où se trouve la France sur une carte de l'Europe ?",
+    "answer": "à l'ouest",
+    "niveau": "CP"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Afrique",
+    "description": "Le deuxième plus grand continent, célèbre pour ses animaux sauvages.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Europe",
+    "description": "Le continent de la France, de l'Allemagne et de l'Italie.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Asie",
+    "description": "Le continent le plus peuplé, avec la Chine et l'Inde.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique",
+    "description": "Le continent divisé en Amérique du Nord et du Sud.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océanie",
+    "description": "Le continent de l'Australie.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Atlantique",
+    "description": "L'océan qui sépare la France des États-Unis.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Indien",
+    "description": "L'océan au sud de l'Asie.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Pacifique",
+    "description": "L'océan le plus vaste, entre l'Asie et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  }
+]

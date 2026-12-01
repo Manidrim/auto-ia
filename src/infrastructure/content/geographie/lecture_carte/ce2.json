@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Quel océan se trouve à l'est de l'Afrique ?",
+    "answer": "océan Indien",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Dans quel hémisphère se situe la France sur un planisphère ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quelle mer borde la France au sud-est ?",
+    "answer": "mer Méditerranée",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel continent se trouve au sud de l'Europe ?",
+    "answer": "Afrique",
+    "niveau": "CE2"
+  }
+]

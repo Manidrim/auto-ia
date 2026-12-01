@@ -8,6 +8,9 @@ import {
   EVENEMENTS,
   CARACTERISTIQUES,
   SYLLABES,
+  CONTINENTS_OCEANS,
+  REPERES_GEOGRAPHIQUES,
+  LECTURE_CARTE,
 } from "./matiere.js";
 
 export const NIVEAUX = {
@@ -15,7 +18,15 @@ export const NIVEAUX = {
     label: "CP",
     min: 1,
     max: 100,
-    matieres: [ADDITIONS, SOUSTRACTIONS, PERIODES, SYLLABES],
+    matieres: [
+      ADDITIONS,
+      SOUSTRACTIONS,
+      PERIODES,
+      SYLLABES,
+      CONTINENTS_OCEANS,
+      REPERES_GEOGRAPHIQUES,
+      LECTURE_CARTE,
+    ],
   },
   CE1: {
     label: "CE1",
@@ -28,6 +39,9 @@ export const NIVEAUX = {
       PERIODES,
       DATES,
       SYLLABES,
+      CONTINENTS_OCEANS,
+      REPERES_GEOGRAPHIQUES,
+      LECTURE_CARTE,
     ],
   },
   CE2: {
@@ -44,6 +58,9 @@ export const NIVEAUX = {
       EVENEMENTS,
       CARACTERISTIQUES,
       SYLLABES,
+      CONTINENTS_OCEANS,
+      REPERES_GEOGRAPHIQUES,
+      LECTURE_CARTE,
     ],
   },
   CM1: {
@@ -60,6 +77,9 @@ export const NIVEAUX = {
       EVENEMENTS,
       CARACTERISTIQUES,
       SYLLABES,
+      CONTINENTS_OCEANS,
+      REPERES_GEOGRAPHIQUES,
+      LECTURE_CARTE,
     ],
   },
   CM2: {
@@ -76,6 +96,9 @@ export const NIVEAUX = {
       EVENEMENTS,
       CARACTERISTIQUES,
       SYLLABES,
+      CONTINENTS_OCEANS,
+      REPERES_GEOGRAPHIQUES,
+      LECTURE_CARTE,
     ],
   },
 };

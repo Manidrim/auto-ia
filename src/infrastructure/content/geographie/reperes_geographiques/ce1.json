@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Dans quel hémisphère se situe la France ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Comment s'appelle la ligne qui fait le tour de la Terre à mi-chemin entre les pôles ?",
+    "answer": "équateur",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quel est le point le plus au nord de la Terre ?",
+    "answer": "pôle Nord",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quel est le point le plus au sud de la Terre ?",
+    "answer": "pôle Sud",
+    "niveau": "CE1"
+  }
+]

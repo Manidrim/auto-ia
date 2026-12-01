@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Afrique",
+    "description": "Le continent où se trouve l'Égypte et le Sahara.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Europe",
+    "description": "Le continent où se trouve la France.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Asie",
+    "description": "Le plus grand continent, où se trouve la Chine.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Nord",
+    "description": "Le continent où se trouvent les États-Unis.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Sud",
+    "description": "Le continent où se trouve le Brésil et l'Amazonie.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Atlantique",
+    "description": "L'océan entre l'Europe et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Pacifique",
+    "description": "Le plus grand océan du monde.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  }
+]

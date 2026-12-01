@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Afrique",
+    "description": "Le continent avec le Nil et le Kilimandjaro.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Europe",
+    "description": "Le continent avec les Alpes et la mer Méditerranée.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Asie",
+    "description": "Le continent avec l'Everest, le plus haut sommet du monde.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Nord",
+    "description": "Le continent avec les Rocheuses.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Sud",
+    "description": "Le continent avec les Andes, la plus longue chaîne de montagnes.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océanie",
+    "description": "Le continent avec l'Australie et la Grande Barrière de corail.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Antarctique",
+    "description": "Le continent le plus froid, couvert de glace.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Arctique",
+    "description": "Le plus petit océan, autour du pôle Nord.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Atlantique",
+    "description": "L'océan séparant l'Europe de l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Pacifique",
+    "description": "L'océan le plus profond et le plus vaste.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Indien",
+    "description": "L'océan bordant l'Inde.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Austral",
+    "description": "L'océan entourant l'Antarctique.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Mer Méditerranée",
+    "description": "La mer entre l'Europe, l'Afrique et l'Asie.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  }
+]

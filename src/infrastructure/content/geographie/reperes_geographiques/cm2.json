@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Dans quel hémisphère se situe l'Afrique du Sud ?",
+    "answer": "hémisphère Sud",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Dans quel hémisphère se situe la Russie ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quelle ligne imaginaire coupe la Terre en deux hémisphères égaux ?",
+    "answer": "équateur",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel méridien de référence sert à mesurer les longitudes ?",
+    "answer": "méridien de Greenwich",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Comment s'appellent les lignes parallèles à l'équateur ?",
+    "answer": "parallèles",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Comment s'appellent les demi-cercles joignant les pôles ?",
+    "answer": "méridiens",
+    "niveau": "CM2"
+  }
+]

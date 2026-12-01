@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Quel océan se trouve à l'ouest de la France sur une carte ?",
+    "answer": "océan Atlantique",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Dans quelle direction se trouve la mer Méditerranée par rapport à la France ?",
+    "answer": "au sud",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Sur une carte, quelle couleur représente souvent les montagnes ?",
+    "answer": "marron",
+    "niveau": "CE1"
+  }
+]

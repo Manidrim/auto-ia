@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Dans quel hémisphère se situe le Brésil ?",
+    "answer": "hémisphère Sud",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Dans quel hémisphère se situe le Canada ?",
+    "answer": "hémisphère Nord",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quelle est la ligne de référence pour mesurer les latitudes ?",
+    "answer": "équateur",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel méridien passe par Greenwich en Angleterre ?",
+    "answer": "méridien de Greenwich",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Comment appelle-t-on les deux extrémités de l'axe de rotation de la Terre ?",
+    "answer": "les pôles",
+    "niveau": "CM1"
+  }
+]

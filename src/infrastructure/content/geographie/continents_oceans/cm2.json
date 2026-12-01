@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Afrique",
+    "description": "Le continent avec le désert du Sahara et le fleuve Nil.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Europe",
+    "description": "Le continent de l'Union européenne, bordé par l'Atlantique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Asie",
+    "description": "Le continent le plus vaste et le plus peuplé.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Nord",
+    "description": "Le continent avec le Grand Canyon.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Amérique du Sud",
+    "description": "Le continent avec la forêt amazonienne et les Andes.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océanie",
+    "description": "Le continent insulaire avec l'Australie.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Antarctique",
+    "description": "Le continent glacé du pôle Sud.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Arctique",
+    "description": "L'océan polaire nord.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Atlantique",
+    "description": "L'océan entre l'Europe/Afrique et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Pacifique",
+    "description": "Le plus grand océan, bordant l'Asie et l'Amérique.",
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Indien",
+    "description": "L'océan au sud de l'Asie.",
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Océan Austral",
+    "description": "L'océan Antarctique.",
+    "niveaux": ["CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Mer des Caraïbes",
+    "description": "La mer entre l'Amérique centrale et les Antilles.",
+    "niveaux": ["CM1", "CM2"]
+  },
+  {
+    "name": "Mer Rouge",
+    "description": "La mer entre l'Afrique et l'Asie.",
+    "niveaux": ["CM1", "CM2"]
+  }
+]
