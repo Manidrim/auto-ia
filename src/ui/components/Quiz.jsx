@@ -17,6 +17,7 @@ const defaultProgress = createLocalStorageProgress();
 const defaultContent = createJsonContentRepository();
 
 export default function Quiz({
+  discipline,
   matiere,
   niveau,
   onExit,
@@ -26,6 +27,7 @@ export default function Quiz({
 }) {
   const [session, setSession] = useState(() =>
     createSession({
+      discipline,
       matiere,
       niveau,
       rand,

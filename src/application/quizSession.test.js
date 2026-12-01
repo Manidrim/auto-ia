@@ -7,6 +7,7 @@ import {
 } from "./quizSession";
 import { NIVEAUX } from "../domain/niveau";
 import { ADDITIONS } from "../domain/matiere";
+import { MATHS } from "../domain/discipline";
 import { createRand } from "../infrastructure/rng";
 
 describe("isCorrect", () => {
@@ -52,6 +53,7 @@ describe("createSession / applyAnswer / nextQuestion", () => {
   it("crée une session et applique des réponses", () => {
     const rand = createRand(123);
     let session = createSession({
+      discipline: MATHS,
       matiere: ADDITIONS,
       niveau: NIVEAUX.CP,
       rand,
