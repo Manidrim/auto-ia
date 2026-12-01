@@ -9,6 +9,7 @@ import { join } from "node:path";
 import { chatJson } from "./mistral.js";
 import { loadPrompt } from "./prompts.js";
 import { makeGh } from "./lib/gh.js";
+import { findDuplicate } from "./lib/duplicate.js";
 
 const [owner, repo] = process.env.GITHUB_REPOSITORY.split("/");
 const { gh } = makeGh({ owner, repo, token: process.env.GITHUB_TOKEN });
@@ -26,6 +27,18 @@ const openIssues = JSON.parse(
     "number,title",
     "--limit",
     "50",
+  ),
+);
+const closedIssues = JSON.parse(
+  gh(
+    "issue",
+    "list",
+    "--state",
+    "closed",
+    "--json",
+    "number,title",
+    "--limit",
+    "100",
   ),
 );
 
@@ -66,6 +79,14 @@ const next = await chatJson([
     }),
   },
 ]);
+
+const duplicate = findDuplicate(next.title, [...openIssues, ...closedIssues]);
+if (duplicate) {
+  console.log(
+    `Issue similaire déjà existante (#${duplicate.number} : ${duplicate.title}) — aucune issue créée.`,
+  );
+  process.exit(0);
+}
 
 const bodyFile = "/tmp/issue-body.md";
 writeFileSync(bodyFile, next.body);
