@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel changement d'état se produit quand l'eau gèle ?",
+    "answer": "solidification",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel changement d'état transforme la glace en eau ?",
+    "answer": "fusion",
+    "niveau": "CP"
+  },
+  {
+    "question": "Comment s'appelle le passage de l'eau liquide à la vapeur ?",
+    "answer": "vaporisation",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel changement d'état fait passer l'eau liquide à la glace ?",
+    "answer": "solidification",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel changement d'état transforme la glace en eau liquide ?",
+    "answer": "fusion",
+    "niveau": "CP"
+  }
+]

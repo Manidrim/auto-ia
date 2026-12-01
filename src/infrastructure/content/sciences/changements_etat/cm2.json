@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel changement d'état transforme l'eau liquide en vapeur ?",
+    "answer": "vaporisation",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel changement d'état transforme la vapeur en eau liquide ?",
+    "answer": "condensation",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel changement d'état transforme la glace en eau liquide ?",
+    "answer": "fusion",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel changement d'état transforme l'eau liquide en glace ?",
+    "answer": "solidification",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel changement d'état fait passer directement un solide à l'état gazeux ?",
+    "answer": "sublimation",
+    "niveau": "CM2"
+  }
+]

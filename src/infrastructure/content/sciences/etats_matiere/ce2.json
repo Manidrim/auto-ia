@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel état est la glace ?",
+    "answer": "solide",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel état est l'huile ?",
+    "answer": "liquide",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel état est le dioxyde de carbone ?",
+    "answer": "gaz",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Un morceau de bois est à quel état ?",
+    "answer": "solide",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Le mercure du thermomètre est à quel état ?",
+    "answer": "liquide",
+    "niveau": "CE2"
+  }
+]

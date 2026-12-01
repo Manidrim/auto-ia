@@ -53,10 +53,11 @@ function entryMatchesNiveau(entry, sujet, niveauLabel) {
 }
 
 function toExercise(sujet, entry) {
+  const base = { acceptedAnswers: entry.acceptedAnswers };
   if (sujet === CONTINENTS_OCEANS) {
-    return { question: entry.description, answer: entry.name };
+    return { question: entry.description, answer: entry.name, ...base };
   }
-  return { question: entry.question, answer: entry.answer };
+  return { question: entry.question, answer: entry.answer, ...base };
 }
 
 export function makeGeographyExercise(

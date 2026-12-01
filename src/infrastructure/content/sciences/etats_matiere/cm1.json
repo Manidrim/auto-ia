@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel état est le fer à température ambiante ?",
+    "answer": "solide",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel état est l'alcool ?",
+    "answer": "liquide",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Quel état est l'hélium dans un ballon ?",
+    "answer": "gaz",
+    "niveau": "CM1"
+  },
+  {
+    "question": "La neige est à quel état ?",
+    "answer": "solide",
+    "niveau": "CM1"
+  },
+  {
+    "question": "Le sirop est à quel état ?",
+    "answer": "liquide",
+    "niveau": "CM1"
+  }
+]

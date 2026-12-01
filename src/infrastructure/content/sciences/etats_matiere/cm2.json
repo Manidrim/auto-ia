@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel état est le diamant ?",
+    "answer": "solide",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel état est le pétrole brut ?",
+    "answer": "liquide",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Quel état est le méthane ?",
+    "answer": "gaz",
+    "niveau": "CM2"
+  },
+  {
+    "question": "Le verre est à quel état ?",
+    "answer": "solide",
+    "niveau": "CM2"
+  },
+  {
+    "question": "L'essence est à quel état ?",
+    "answer": "liquide",
+    "niveau": "CM2"
+  }
+]
