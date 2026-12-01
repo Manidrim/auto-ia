@@ -36,6 +36,7 @@ export { ETATS_MATIERE, CHANGEMENTS_ETAT };
 export const MATIERES = {
   [ADDITIONS]: {
     label: "Additions",
+    discipline: "maths",
     generate: (niveau, rand) => {
       const a = randomInt(niveau.min, niveau.max, rand);
       const b = randomInt(niveau.min, niveau.max, rand);
@@ -44,6 +45,7 @@ export const MATIERES = {
   },
   [SOUSTRACTIONS]: {
     label: "Soustractions",
+    discipline: "maths",
     generate: (niveau, rand) => {
       const a = randomInt(niveau.min, niveau.max, rand);
       const b = randomInt(niveau.min, a, rand);
@@ -52,6 +54,7 @@ export const MATIERES = {
   },
   [MULTIPLICATIONS]: {
     label: "Multiplications",
+    discipline: "maths",
     generate: (niveau, rand) => {
       const a = randomInt(niveau.min, niveau.max, rand);
       const b = randomInt(1, 10, rand);
@@ -60,6 +63,7 @@ export const MATIERES = {
   },
   [DIVISIONS]: {
     label: "Divisions",
+    discipline: "maths",
     generate: (niveau, rand) => {
       const b = randomInt(1, Math.min(20, Math.floor(niveau.max / 2)), rand);
       const result = randomInt(
@@ -73,51 +77,61 @@ export const MATIERES = {
   },
   [PERIODES]: {
     label: HISTORY_MATIERES[PERIODES].label,
+    discipline: "histoire",
     generate: (niveau, rand, content) =>
       makeHistoryExercise(PERIODES, niveau, rand, content),
   },
   [DATES]: {
     label: HISTORY_MATIERES[DATES].label,
+    discipline: "histoire",
     generate: (niveau, rand, content) =>
       makeHistoryExercise(DATES, niveau, rand, content),
   },
   [EVENEMENTS]: {
     label: HISTORY_MATIERES[EVENEMENTS].label,
+    discipline: "histoire",
     generate: (niveau, rand, content) =>
       makeHistoryExercise(EVENEMENTS, niveau, rand, content),
   },
   [CARACTERISTIQUES]: {
     label: HISTORY_MATIERES[CARACTERISTIQUES].label,
+    discipline: "histoire",
     generate: (niveau, rand, content) =>
       makeHistoryExercise(CARACTERISTIQUES, niveau, rand, content),
   },
   [SYLLABES]: {
     label: "Syllabes (oral)",
+    discipline: "francais",
     generate: (niveau, rand, content) =>
       makeFrenchExercise(SYLLABES, niveau, rand, content),
   },
   [CONTINENTS_OCEANS]: {
     label: GEOGRAPHY_MATIERES[CONTINENTS_OCEANS].label,
+    discipline: "geographie",
     generate: (niveau, rand, content) =>
       makeGeographyExercise(CONTINENTS_OCEANS, niveau, rand, content),
   },
   [REPERES_GEOGRAPHIQUES]: {
     label: GEOGRAPHY_MATIERES[REPERES_GEOGRAPHIQUES].label,
+    discipline: "geographie",
     generate: (niveau, rand, content) =>
       makeGeographyExercise(REPERES_GEOGRAPHIQUES, niveau, rand, content),
   },
   [LECTURE_CARTE]: {
     label: GEOGRAPHY_MATIERES[LECTURE_CARTE].label,
+    discipline: "geographie",
     generate: (niveau, rand, content) =>
       makeGeographyExercise(LECTURE_CARTE, niveau, rand, content),
   },
   [ETATS_MATIERE]: {
     label: SCIENCE_MATIERES[ETATS_MATIERE].label,
+    discipline: "sciences",
     generate: (niveau, rand, content) =>
       makeScienceExercise(ETATS_MATIERE, niveau, rand, content),
   },
   [CHANGEMENTS_ETAT]: {
     label: SCIENCE_MATIERES[CHANGEMENTS_ETAT].label,
+    discipline: "sciences",
     generate: (niveau, rand, content) =>
       makeScienceExercise(CHANGEMENTS_ETAT, niveau, rand, content),
   },

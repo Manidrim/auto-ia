@@ -25,6 +25,7 @@ export function isCorrect(exercise, value) {
 }
 
 export function createSession({
+  discipline,
   matiere,
   niveau,
   rand = Math.random,
@@ -33,6 +34,7 @@ export function createSession({
   content = null,
 }) {
   return {
+    discipline,
     matiere,
     niveau,
     rand,
@@ -43,7 +45,7 @@ export function createSession({
     score: 0,
     answers: [],
     lastResult: null,
-    exercise: makeExercise(matiere, niveau, rand, content),
+    exercise: makeExercise(discipline, matiere, niveau, rand, content),
   };
 }
 
@@ -69,6 +71,7 @@ export function nextQuestion(session) {
     exercise:
       count < session.total
         ? makeExercise(
+            session.discipline,
             session.matiere,
             session.niveau,
             session.rand,

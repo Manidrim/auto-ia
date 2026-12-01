@@ -16,7 +16,7 @@ Projet qui **s'auto-alimente** : l'IA propose, tu valides, l'IA code, la CI vér
 
 ## Le site
 
-Site Vite + React pour des élèves de primaire (CP à CM2) : exercices dans les matières du programme scolaire — français, maths, histoire, géographie, sciences, anglais, EMC — avec score et feedback immédiat.
+Site Vite + React pour des élèves de primaire (CP à CM2) : exercices dans les **disciplines** du programme scolaire — français, maths, histoire, géographie, sciences, anglais, EMC — avec score et feedback immédiat. Parcours : **niveau → discipline → sujet → quiz**.
 
 **Orientation produit** : les issues générées automatiquement doivent apporter du contenu pédagogique de niveau (matières et notions du programme, par classe), pas seulement des fonctionnalités d'interface.
 
@@ -30,31 +30,31 @@ npm run build
 
 ## Architecture (hexagonale light)
 
-- `src/domain/` — cœur métier **pur** (aucun import React/DOM/localStorage) : `niveau.js`, `matiere.js` (registre des matières), `exercice.js`, `random.js`, `content/` (logique des matières à contenu, ex. `histoire.js`). Le générateur de hasard est injecté (`rand`), ce qui rend les tests déterministes.
+- `src/domain/` — cœur métier **pur** (aucun import React/DOM/localStorage) : `niveau.js`, `discipline.js` (registre des disciplines et de leurs sujets), `matiere.js` (registre des sous-matières/sujets, rattachés à une discipline), `exercice.js`, `random.js`, `content/` (logique des matières à contenu, ex. `histoire.js`). Le générateur de hasard est injecté (`rand`), ce qui rend les tests déterministes.
 - `src/application/` — cas d'usage : `quizSession.js` (session, scoring), `ports.js` (contrats `ProgressRepository` et `ContentRepository`).
 - `src/infrastructure/` — adaptateurs : `rng.js` (rand seedable), `localStorageProgress.js` (implémente `ProgressRepository`), `jsonContentRepository.js` (implémente `ContentRepository` depuis les JSON), `content/` (données embarquées).
 - `src/ui/` — adaptateur pilotant (React) : `App.jsx`, `components/Quiz.jsx`.
 
 ## Contenu pédagogique (JSON par matière et sujet)
 
-Les questions/réponses des matières « à contenu » (histoire, puis géographie, sciences, français…) vivent dans des **fichiers JSON** organisés par matière et par sujet :
+Les questions/réponses des matières « à contenu » (histoire, puis géographie, sciences, français…) vivent dans des **fichiers JSON** organisés par discipline, par sujet et par niveau :
 
 ```
-src/infrastructure/content/<matiere>/<sujet>.json   # un fichier JSON par sujet
-src/infrastructure/content/<matiere>/index.js        # registre des sujets de la matière
+src/infrastructure/content/<discipline>/<sujet>/<niveau>.json   # un fichier JSON par sujet et niveau
+src/infrastructure/content/<discipline>/index.js                  # registre des sujets de la discipline
 ```
 
-Exemple : `src/infrastructure/content/histoire/` contient `periodes.json`, `dates.json`, `evenements.json`, `caracteristiques.json`.
+Exemple : `src/infrastructure/content/histoire/` contient `periodes/`, `dates/`, `evenements/`, `caracteristiques/` (chacun avec `cp.json` à `cm2.json`).
 
 Ces JSON sont servis via le **port `ContentRepository`** (`src/application/ports.js`) :
 
-- `listEntries(matiere, sujet)` renvoie les entrées brutes d'un sujet (contrat synchrone) ;
+- `listEntries(discipline, sujet, niveau)` renvoie les entrées brutes d'un sujet pour un niveau (contrat synchrone) ;
 - l'adaptateur par défaut est `createJsonContentRepository()` (`src/infrastructure/jsonContentRepository.js`), injecté dans `Quiz.jsx` (`content = createJsonContentRepository()`), comme `defaultProgress` ;
-- le domaine reste pur : il reçoit le repository injecté (`makeExercise(matiere, niveau, rand, content)`) et garde le filtrage par niveau + le tirage aléatoire.
+- le domaine reste pur : il reçoit le repository injecté (`makeExercise(discipline, sousMatiere, niveau, rand, content)`, avec validation que le sujet appartient à la discipline et est autorisé pour le niveau) et garde le filtrage par niveau + le tirage aléatoire.
 
 **Passer à une base de données plus tard** : écrire un nouvel adaptateur, ex. `createApiContentRepository(baseUrl)`, conforme au même port, et l'injecter à la place de l'adaptateur JSON — aucun changement dans le domaine ni l'application.
 
-Pour ajouter une matière ou un sujet : créer le dossier/fichiers JSON sous `src/infrastructure/content/<matiere>/`, les enregistrer dans son `index.js`, puis déclarer le sujet dans `src/domain/matiere.js`.
+Pour ajouter une discipline ou un sujet : créer le dossier/fichiers JSON sous `src/infrastructure/content/<discipline>/`, les enregistrer dans son `index.js`, déclarer le sujet dans `src/domain/matiere.js` (avec sa `discipline`) et l'ajouter à la liste `matieres` de la discipline dans `src/domain/discipline.js`.
 
 **Conformité aux programmes** : le sujet français « Syllabes » (dénombrer les syllabes d'un mot) s'appuie sur le **programme de français du cycle 2** — arrêté du 22 octobre 2024, publié au **BO n° 41 du 31 octobre 2024**, en vigueur à la rentrée 2025 : conscience phonologique et décodage (« déchiffrer des syllabes, des mots puis des phrases », CP–CE2, avec la segmentation en syllabes évaluée à l'entrée au CP) ; l'exercice est prolongé en CM1/CM2 pour le décodage des mots longs (fluence de lecture).
 

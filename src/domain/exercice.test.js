@@ -10,6 +10,7 @@ import {
   CARACTERISTIQUES,
 } from "./matiere";
 import { NIVEAUX } from "./niveau";
+import { MATHS, HISTOIRE } from "./discipline";
 import { makeExercise } from "./exercice";
 import { randomInt } from "./random";
 import { createRand } from "../infrastructure/rng";
@@ -83,14 +84,16 @@ describe("randomInt", () => {
 describe("makeExercise", () => {
   describe("CP", () => {
     it("autorise uniquement additions et soustractions", () => {
-      expect(() => makeExercise(MULTIPLICATIONS, NIVEAUX.CP)).toThrow();
-      expect(() => makeExercise(DIVISIONS, NIVEAUX.CP)).toThrow();
-      expect(() => makeExercise(ADDITIONS, NIVEAUX.CP)).not.toThrow();
-      expect(() => makeExercise(SOUSTRACTIONS, NIVEAUX.CP)).not.toThrow();
+      expect(() => makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CP)).toThrow();
+      expect(() => makeExercise(MATHS, DIVISIONS, NIVEAUX.CP)).toThrow();
+      expect(() => makeExercise(MATHS, ADDITIONS, NIVEAUX.CP)).not.toThrow();
+      expect(() =>
+        makeExercise(MATHS, SOUSTRACTIONS, NIVEAUX.CP),
+      ).not.toThrow();
     });
 
     it("génère une addition correcte avec nombres jusqu'à 100", () => {
-      const ex = makeExercise(ADDITIONS, NIVEAUX.CP);
+      const ex = makeExercise(MATHS, ADDITIONS, NIVEAUX.CP);
       const [a, b] = ex.question.split(" + ").map(Number);
       expect(ex.answer).toBe(a + b);
       expect(a).toBeGreaterThanOrEqual(1);
@@ -100,7 +103,7 @@ describe("makeExercise", () => {
     });
 
     it("génère une soustraction avec un résultat positif", () => {
-      const ex = makeExercise(SOUSTRACTIONS, NIVEAUX.CP);
+      const ex = makeExercise(MATHS, SOUSTRACTIONS, NIVEAUX.CP);
       const [a, b] = ex.question.split(" - ").map(Number);
       expect(ex.answer).toBe(a - b);
       expect(ex.answer).toBeGreaterThanOrEqual(0);
@@ -113,14 +116,18 @@ describe("makeExercise", () => {
 
   describe("CE1", () => {
     it("autorise additions, soustractions et multiplications", () => {
-      expect(() => makeExercise(ADDITIONS, NIVEAUX.CE1)).not.toThrow();
-      expect(() => makeExercise(SOUSTRACTIONS, NIVEAUX.CE1)).not.toThrow();
-      expect(() => makeExercise(MULTIPLICATIONS, NIVEAUX.CE1)).not.toThrow();
-      expect(() => makeExercise(DIVISIONS, NIVEAUX.CE1)).toThrow();
+      expect(() => makeExercise(MATHS, ADDITIONS, NIVEAUX.CE1)).not.toThrow();
+      expect(() =>
+        makeExercise(MATHS, SOUSTRACTIONS, NIVEAUX.CE1),
+      ).not.toThrow();
+      expect(() =>
+        makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CE1),
+      ).not.toThrow();
+      expect(() => makeExercise(MATHS, DIVISIONS, NIVEAUX.CE1)).toThrow();
     });
 
     it("génère une multiplication avec tables de 1 à 10", () => {
-      const ex = makeExercise(MULTIPLICATIONS, NIVEAUX.CE1);
+      const ex = makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CE1);
       const [a, b] = ex.question.split(" × ").map(Number);
       expect(ex.answer).toBe(a * b);
       expect(b).toBeGreaterThanOrEqual(1);
@@ -132,14 +139,18 @@ describe("makeExercise", () => {
 
   describe("CE2", () => {
     it("autorise toutes les opérations", () => {
-      expect(() => makeExercise(ADDITIONS, NIVEAUX.CE2)).not.toThrow();
-      expect(() => makeExercise(SOUSTRACTIONS, NIVEAUX.CE2)).not.toThrow();
-      expect(() => makeExercise(MULTIPLICATIONS, NIVEAUX.CE2)).not.toThrow();
-      expect(() => makeExercise(DIVISIONS, NIVEAUX.CE2)).not.toThrow();
+      expect(() => makeExercise(MATHS, ADDITIONS, NIVEAUX.CE2)).not.toThrow();
+      expect(() =>
+        makeExercise(MATHS, SOUSTRACTIONS, NIVEAUX.CE2),
+      ).not.toThrow();
+      expect(() =>
+        makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CE2),
+      ).not.toThrow();
+      expect(() => makeExercise(MATHS, DIVISIONS, NIVEAUX.CE2)).not.toThrow();
     });
 
     it("génère une division simple", () => {
-      const ex = makeExercise(DIVISIONS, NIVEAUX.CE2);
+      const ex = makeExercise(MATHS, DIVISIONS, NIVEAUX.CE2);
       const [a, b] = ex.question.split(" ÷ ").map(Number);
       expect(ex.answer).toBe(a / b);
       expect(Number.isInteger(ex.answer)).toBe(true);
@@ -152,14 +163,14 @@ describe("makeExercise", () => {
 
   describe("CM1", () => {
     it("autorise toutes les opérations avec nombres jusqu'à 10000", () => {
-      const exAdd = makeExercise(ADDITIONS, NIVEAUX.CM1);
+      const exAdd = makeExercise(MATHS, ADDITIONS, NIVEAUX.CM1);
       const [aAdd, bAdd] = exAdd.question.split(" + ").map(Number);
       expect(aAdd).toBeGreaterThanOrEqual(1);
       expect(aAdd).toBeLessThanOrEqual(10000);
       expect(bAdd).toBeGreaterThanOrEqual(1);
       expect(bAdd).toBeLessThanOrEqual(10000);
 
-      const exMul = makeExercise(MULTIPLICATIONS, NIVEAUX.CM1);
+      const exMul = makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CM1);
       const [aMul, bMul] = exMul.question.split(" × ").map(Number);
       expect(aMul).toBeGreaterThanOrEqual(1);
       expect(aMul).toBeLessThanOrEqual(10000);
@@ -170,14 +181,14 @@ describe("makeExercise", () => {
 
   describe("CM2", () => {
     it("autorise toutes les opérations avec grands nombres", () => {
-      const exAdd = makeExercise(ADDITIONS, NIVEAUX.CM2);
+      const exAdd = makeExercise(MATHS, ADDITIONS, NIVEAUX.CM2);
       const [aAdd, bAdd] = exAdd.question.split(" + ").map(Number);
       expect(aAdd).toBeGreaterThanOrEqual(1);
       expect(aAdd).toBeLessThanOrEqual(1000000);
       expect(bAdd).toBeGreaterThanOrEqual(1);
       expect(bAdd).toBeLessThanOrEqual(1000000);
 
-      const exDiv = makeExercise(DIVISIONS, NIVEAUX.CM2);
+      const exDiv = makeExercise(MATHS, DIVISIONS, NIVEAUX.CM2);
       const [aDiv, bDiv] = exDiv.question.split(" ÷ ").map(Number);
       expect(aDiv).toBeGreaterThanOrEqual(1);
       expect(aDiv).toBeLessThanOrEqual(1000000);
@@ -187,13 +198,13 @@ describe("makeExercise", () => {
   });
 
   it("rejette une matière non autorisée pour un niveau", () => {
-    expect(() => makeExercise(MULTIPLICATIONS, NIVEAUX.CP)).toThrow();
-    expect(() => makeExercise(DIVISIONS, NIVEAUX.CE1)).toThrow();
+    expect(() => makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CP)).toThrow();
+    expect(() => makeExercise(MATHS, DIVISIONS, NIVEAUX.CE1)).toThrow();
   });
 
   it("est déterministe avec un rand seedé", () => {
-    const a = makeExercise(ADDITIONS, NIVEAUX.CE2, createRand(42));
-    const b = makeExercise(ADDITIONS, NIVEAUX.CE2, createRand(42));
+    const a = makeExercise(MATHS, ADDITIONS, NIVEAUX.CE2, createRand(42));
+    const b = makeExercise(MATHS, ADDITIONS, NIVEAUX.CE2, createRand(42));
     expect(a).toEqual(b);
   });
 });
@@ -202,40 +213,43 @@ describe("Histoire", () => {
   it("autorise les périodes dès le CP, les dates à partir du CE1, les événements à partir du CE2, les caractéristiques à partir du CE2", () => {
     const content = fakeContent();
     expect(() =>
-      makeExercise(PERIODES, NIVEAUX.CP, undefined, content),
+      makeExercise(HISTOIRE, PERIODES, NIVEAUX.CP, undefined, content),
     ).not.toThrow();
-    expect(() => makeExercise(DATES, NIVEAUX.CP, undefined, content)).toThrow();
     expect(() =>
-      makeExercise(EVENEMENTS, NIVEAUX.CE1, undefined, content),
+      makeExercise(HISTOIRE, DATES, NIVEAUX.CP, undefined, content),
     ).toThrow();
     expect(() =>
-      makeExercise(CARACTERISTIQUES, NIVEAUX.CE1, undefined, content),
+      makeExercise(HISTOIRE, EVENEMENTS, NIVEAUX.CE1, undefined, content),
     ).toThrow();
     expect(() =>
-      makeExercise(DATES, NIVEAUX.CE1, undefined, content),
+      makeExercise(HISTOIRE, CARACTERISTIQUES, NIVEAUX.CE1, undefined, content),
+    ).toThrow();
+    expect(() =>
+      makeExercise(HISTOIRE, DATES, NIVEAUX.CE1, undefined, content),
     ).not.toThrow();
     expect(() =>
-      makeExercise(EVENEMENTS, NIVEAUX.CE2, undefined, content),
+      makeExercise(HISTOIRE, EVENEMENTS, NIVEAUX.CE2, undefined, content),
     ).not.toThrow();
     expect(() =>
-      makeExercise(CARACTERISTIQUES, NIVEAUX.CE2, undefined, content),
+      makeExercise(HISTOIRE, CARACTERISTIQUES, NIVEAUX.CE2, undefined, content),
     ).not.toThrow();
     expect(() =>
-      makeExercise(EVENEMENTS, NIVEAUX.CM2, undefined, content),
+      makeExercise(HISTOIRE, EVENEMENTS, NIVEAUX.CM2, undefined, content),
     ).not.toThrow();
     expect(() =>
-      makeExercise(CARACTERISTIQUES, NIVEAUX.CM2, undefined, content),
+      makeExercise(HISTOIRE, CARACTERISTIQUES, NIVEAUX.CM2, undefined, content),
     ).not.toThrow();
   });
 
   it("exige un ContentRepository pour les matières d'histoire", () => {
-    expect(() => makeExercise(PERIODES, NIVEAUX.CP)).toThrow(
+    expect(() => makeExercise(HISTOIRE, PERIODES, NIVEAUX.CP)).toThrow(
       /ContentRepository/,
     );
   });
 
   it("génère une question et une réponse textuelles pour les périodes", () => {
     const ex = makeExercise(
+      HISTOIRE,
       PERIODES,
       NIVEAUX.CE2,
       createRand(1),
@@ -248,7 +262,13 @@ describe("Histoire", () => {
   });
 
   it("génère une question et une réponse textuelles pour les dates", () => {
-    const ex = makeExercise(DATES, NIVEAUX.CE2, createRand(1), fakeContent());
+    const ex = makeExercise(
+      HISTOIRE,
+      DATES,
+      NIVEAUX.CE2,
+      createRand(1),
+      fakeContent(),
+    );
     expect(typeof ex.question).toBe("string");
     expect(typeof ex.answer).toBe("string");
     expect(ex.question.length).toBeGreaterThan(0);
@@ -257,6 +277,7 @@ describe("Histoire", () => {
 
   it("génère une question et une réponse textuelles pour les événements", () => {
     const ex = makeExercise(
+      HISTOIRE,
       EVENEMENTS,
       NIVEAUX.CE2,
       createRand(1),
@@ -270,6 +291,7 @@ describe("Histoire", () => {
 
   it("génère une question et une réponse textuelles pour les caractéristiques", () => {
     const ex = makeExercise(
+      HISTOIRE,
       CARACTERISTIQUES,
       NIVEAUX.CE2,
       createRand(1),
@@ -286,7 +308,13 @@ describe("Histoire", () => {
       listEntries: () => [{ question: "Q ?", niveau: "CE2" }],
     };
     expect(() =>
-      makeExercise(CARACTERISTIQUES, NIVEAUX.CE2, createRand(1), badContent),
+      makeExercise(
+        HISTOIRE,
+        CARACTERISTIQUES,
+        NIVEAUX.CE2,
+        createRand(1),
+        badContent,
+      ),
     ).toThrow(/invalide/i);
   });
 
@@ -295,7 +323,7 @@ describe("Histoire", () => {
       listEntries: () => [{ name: "X", date: "Y", niveaux: ["CP", "L2"] }],
     };
     expect(() =>
-      makeExercise(PERIODES, NIVEAUX.CP, createRand(1), badContent),
+      makeExercise(HISTOIRE, PERIODES, NIVEAUX.CP, createRand(1), badContent),
     ).toThrow(/invalide/i);
   });
 
@@ -312,7 +340,33 @@ describe("Histoire", () => {
       ],
     };
     expect(() =>
-      makeExercise(DATES, NIVEAUX.CE2, createRand(1), content),
+      makeExercise(HISTOIRE, DATES, NIVEAUX.CE2, createRand(1), content),
     ).toThrow(/CE2/);
+  });
+});
+
+describe("Validation discipline", () => {
+  it("rejette une discipline inconnue", () => {
+    expect(() => makeExercise("latin", ADDITIONS, NIVEAUX.CE2)).toThrow(
+      /Discipline inconnue/,
+    );
+  });
+
+  it("rejette une sous-matière qui n'appartient pas à la discipline", () => {
+    expect(() =>
+      makeExercise(MATHS, PERIODES, NIVEAUX.CE2, undefined, fakeContent()),
+    ).toThrow(/appartient/);
+    expect(() => makeExercise(HISTOIRE, ADDITIONS, NIVEAUX.CE2)).toThrow(
+      /appartient/,
+    );
+  });
+
+  it("rejette une sous-matière autorisée dans la discipline mais pas pour le niveau", () => {
+    expect(() => makeExercise(MATHS, MULTIPLICATIONS, NIVEAUX.CP)).toThrow(
+      /pas autorisée/,
+    );
+    expect(() =>
+      makeExercise(HISTOIRE, DATES, NIVEAUX.CP, undefined, fakeContent()),
+    ).toThrow(/pas autorisée/);
   });
 });

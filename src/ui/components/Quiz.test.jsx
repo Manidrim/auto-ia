@@ -2,7 +2,8 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import Quiz from "./Quiz";
 import { NIVEAUX } from "../../domain/niveau";
-import { ADDITIONS, PERIODES, FRANCAIS, SYLLABES } from "../../domain/matiere";
+import { ADDITIONS, PERIODES, SYLLABES } from "../../domain/matiere";
+import { MATHS, HISTOIRE, FRANCAIS } from "../../domain/discipline";
 import { createRand } from "../../infrastructure/rng";
 
 function memoryProgress() {
@@ -64,6 +65,7 @@ describe("Quiz", () => {
     const progress = memoryProgress();
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -79,6 +81,7 @@ describe("Quiz", () => {
   it("accepte une réponse textuelle (histoire) via le ContentRepository injecté", () => {
     render(
       <Quiz
+        discipline={HISTOIRE}
         matiere={PERIODES}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -98,6 +101,7 @@ describe("Quiz", () => {
   it("utilise l'adaptateur JSON par défaut pour l'histoire", () => {
     render(
       <Quiz
+        discipline={HISTOIRE}
         matiere={PERIODES}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -112,6 +116,7 @@ describe("Quiz", () => {
   it("signale une mauvaise réponse en affichant la bonne réponse", () => {
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -132,6 +137,7 @@ describe("Quiz", () => {
   it("ne compte pas une réponse vide comme correcte", () => {
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -150,6 +156,7 @@ describe("Quiz", () => {
     const progress = memoryProgress();
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -171,6 +178,7 @@ describe("Quiz", () => {
     const onExit = vi.fn();
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={onExit}
@@ -187,6 +195,7 @@ describe("Quiz", () => {
     const confirmSpy = vi.spyOn(window, "confirm").mockReturnValue(false);
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={onExit}
@@ -207,6 +216,7 @@ describe("Quiz", () => {
   it("persiste les points via l'adaptateur localStorage par défaut", () => {
     const { unmount } = render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -218,6 +228,7 @@ describe("Quiz", () => {
     unmount();
     render(
       <Quiz
+        discipline={MATHS}
         matiere={ADDITIONS}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
@@ -230,6 +241,7 @@ describe("Quiz", () => {
   it("affiche un exercice de français sur les syllabes", () => {
     render(
       <Quiz
+        discipline={FRANCAIS}
         matiere={SYLLABES}
         niveau={NIVEAUX.CP}
         onExit={() => {}}
