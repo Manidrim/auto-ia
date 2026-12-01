@@ -10,6 +10,10 @@ import { chatJson } from "./mistral.js";
 import { loadPrompt } from "./prompts.js";
 import { makeGh } from "./lib/gh.js";
 import { findDuplicate } from "./lib/duplicate.js";
+import {
+  resolveMaxOpenIssues,
+  hasReachedOpenIssueLimit,
+} from "./lib/open-issue-limit.js";
 
 const [owner, repo] = process.env.GITHUB_REPOSITORY.split("/");
 const { gh } = makeGh({ owner, repo, token: process.env.GITHUB_TOKEN });
@@ -41,6 +45,14 @@ const closedIssues = JSON.parse(
     "100",
   ),
 );
+
+const maxOpenIssues = resolveMaxOpenIssues();
+if (hasReachedOpenIssueLimit(openIssues.length, maxOpenIssues)) {
+  console.log(
+    `Limite atteinte : ${openIssues.length} issues ouvertes (max ${maxOpenIssues}) \u2014 aucune issue cr\u00e9e.`,
+  );
+  process.exit(0);
+}
 
 function collectJsFiles(dir) {
   if (!existsSync(dir)) return [];
