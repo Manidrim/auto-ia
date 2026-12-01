@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Débarquement en Normandie",
+    "date": "6 juin 1944",
+    "niveau": "CM2",
+    "description": "Les Alliés libèrent la France pendant la Seconde Guerre mondiale.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Fin de la Seconde Guerre mondiale en Europe",
+    "date": "8 mai 1945",
+    "niveau": "CM2",
+    "description": "L'Allemagne capitule.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Décolonisation de l'Algérie",
+    "date": "1962",
+    "niveau": "CM2",
+    "description": "L'Algérie devient indépendante après une longue guerre.",
+    "periode": "Époque contemporaine"
+  }
+]

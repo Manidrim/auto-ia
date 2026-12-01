@@ -65,7 +65,7 @@ export function makeFrenchExercise(
   if (sujet !== SYLLABES) {
     throw new Error(`Sujet inconnu : ${sujet}`);
   }
-  const entries = content.listEntries(FRANCAIS, sujet);
+  const entries = content.listEntries(FRANCAIS, sujet, niveau.label);
   if (!Array.isArray(entries) || entries.length === 0) {
     throw new Error(`Aucune entrée disponible pour le sujet ${sujet}`);
   }

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Chute de l'Empire romain d'Occident",
+    "date": "476",
+    "niveau": "CE1",
+    "description": "Fin de l'Antiquité et début du Moyen Âge.",
+    "periode": "Moyen Âge"
+  },
+  {
+    "name": "Charlemagne est couronné empereur",
+    "date": "800",
+    "niveau": "CE1",
+    "description": "Il unifie une grande partie de l'Europe.",
+    "periode": "Moyen Âge"
+  },
+  {
+    "name": "Découverte de l'Amérique par Christophe Colomb",
+    "date": "1492",
+    "niveau": "CE1",
+    "description": "Un nouveau continent est découvert.",
+    "periode": "Temps modernes"
+  }
+]

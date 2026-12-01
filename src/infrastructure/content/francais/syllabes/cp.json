@@ -1,0 +1,52 @@
+[
+  {
+    "mot": "chat",
+    "nbSyllabes": 1,
+    "niveau": "CP"
+  },
+  {
+    "mot": "maison",
+    "nbSyllabes": 2,
+    "niveau": "CP"
+  },
+  {
+    "mot": "lapin",
+    "nbSyllabes": 2,
+    "niveau": "CP"
+  },
+  {
+    "mot": "papa",
+    "nbSyllabes": 2,
+    "niveau": "CP"
+  },
+  {
+    "mot": "maman",
+    "nbSyllabes": 2,
+    "niveau": "CP"
+  },
+  {
+    "mot": "lit",
+    "nbSyllabes": 1,
+    "niveau": "CP"
+  },
+  {
+    "mot": "soleil",
+    "nbSyllabes": 2,
+    "niveau": "CP"
+  },
+  {
+    "mot": "vache",
+    "nbSyllabes": 1,
+    "niveau": "CP"
+  },
+  {
+    "mot": "fleur",
+    "nbSyllabes": 1,
+    "niveau": "CP"
+  },
+  {
+    "mot": "pain",
+    "nbSyllabes": 1,
+    "niveau": "CP"
+  }
+]

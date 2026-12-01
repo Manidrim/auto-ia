@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Première Guerre mondiale",
+    "date": "1914-1918",
+    "niveau": "CM1",
+    "description": "Un conflit mondial entre plusieurs pays.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Seconde Guerre mondiale",
+    "date": "1939-1945",
+    "niveau": "CM1",
+    "description": "Un autre grand conflit mondial.",
+    "periode": "Époque contemporaine"
+  }
+]

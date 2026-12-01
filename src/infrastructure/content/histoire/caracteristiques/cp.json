@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Quelle période a vu l'invention de l'écriture ?",
+    "answer": "Antiquité",
+    "niveau": "CP",
+    "periode": "Antiquité"
+  },
+  {
+    "question": "Quelle période a vu la construction des pyramides ?",
+    "answer": "Antiquité",
+    "niveau": "CP",
+    "periode": "Antiquité"
+  },
+  {
+    "question": "Quelle période a vu les châteaux forts ?",
+    "answer": "Moyen Âge",
+    "niveau": "CP",
+    "periode": "Moyen Âge"
+  }
+]

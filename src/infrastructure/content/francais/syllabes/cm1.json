@@ -1,0 +1,52 @@
+[
+  {
+    "mot": "sauterelle",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "bibliothèque",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "magnétoscope",
+    "nbSyllabes": 4,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "télévision",
+    "nbSyllabes": 4,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "photographie",
+    "nbSyllabes": 4,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "incroyable",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "restaurant",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "pyjama",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "libellule",
+    "nbSyllabes": 3,
+    "niveau": "CM1"
+  },
+  {
+    "mot": "hippopotame",
+    "nbSyllabes": 4,
+    "niveau": "CM1"
+  }
+]
