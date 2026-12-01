@@ -1,0 +1,52 @@
+[
+  {
+    "mot": "table",
+    "nbSyllabes": 1,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "chapeau",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "lune",
+    "nbSyllabes": 1,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "école",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "arbre",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "fenêtre",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "chemise",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "livre",
+    "nbSyllabes": 1,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "bateau",
+    "nbSyllabes": 2,
+    "niveau": "CE1"
+  },
+  {
+    "mot": "doigt",
+    "nbSyllabes": 1,
+    "niveau": "CE1"
+  }
+]

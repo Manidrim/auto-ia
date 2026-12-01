@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Révolution française",
+    "date": "1789",
+    "niveau": "CE2",
+    "description": "Le peuple se révolte contre le roi.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Déclaration des droits de l'homme et du citoyen",
+    "date": "1789",
+    "niveau": "CE2",
+    "description": "Un texte important pour les libertés.",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "name": "Napoléon devient empereur",
+    "date": "1804",
+    "niveau": "CE2",
+    "description": "Il dirige la France et fait la guerre en Europe.",
+    "periode": "Époque contemporaine"
+  }
+]

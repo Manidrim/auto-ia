@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Préhistoire",
+    "date": "Il y a plus de 2 millions d'années",
+    "duree": "Très longue période",
+    "caracteristiques": [
+      "Apparition des premiers humains",
+      "Invention de l'outil",
+      "Découverte du feu",
+      "Début de l'art (peintures rupestres)"
+    ],
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Antiquité",
+    "date": "Vers 3000 av. J.-C. à 476",
+    "duree": "Environ 3500 ans",
+    "caracteristiques": [
+      "Naissance des premières civilisations (Égypte, Mésopotamie)",
+      "Développement de l'écriture",
+      "Construction des pyramides",
+      "Guerres entre cités-États (Rome, Carthage)",
+      "Naissance de la démocratie à Athènes"
+    ],
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Moyen Âge",
+    "date": "476 à 1492",
+    "duree": "Environ 1000 ans",
+    "caracteristiques": [
+      "Chute de l'Empire romain d'Occident",
+      "Développement du christianisme",
+      "Système féodal",
+      "Construction des châteaux forts",
+      "Invasions vikings et arabes",
+      "Fin marquée par la découverte de l'Amérique"
+    ],
+    "niveaux": ["CP", "CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Temps modernes",
+    "date": "1492 à 1789",
+    "duree": "Environ 300 ans",
+    "caracteristiques": [
+      "Découverte de l'Amérique par Christophe Colomb",
+      "Développement des grandes explorations",
+      "Réforme protestante",
+      "Début de la monarchie absolue en France",
+      "Invention de l'imprimerie",
+      "Fin marquée par la Révolution française"
+    ],
+    "niveaux": ["CE1", "CE2", "CM1", "CM2"]
+  },
+  {
+    "name": "Époque contemporaine",
+    "date": "1789 à aujourd'hui",
+    "duree": "Environ 230 ans",
+    "caracteristiques": [
+      "Révolution française et Déclaration des droits de l'homme",
+      "Industrialisation",
+      "Guerres mondiales",
+      "Décolonisation",
+      "Construction de l'Union européenne",
+      "Développement des technologies numériques"
+    ],
+    "niveaux": ["CE2", "CM1", "CM2"]
+  }
+]

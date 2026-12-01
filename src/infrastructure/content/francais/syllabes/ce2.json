@@ -1,0 +1,52 @@
+[
+  {
+    "mot": "champignon",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "ordinateur",
+    "nbSyllabes": 4,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "éléphant",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "girafe",
+    "nbSyllabes": 2,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "parapluie",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "crocodile",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "avion",
+    "nbSyllabes": 2,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "chocolat",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "escargot",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  },
+  {
+    "mot": "kangourou",
+    "nbSyllabes": 3,
+    "niveau": "CE2"
+  }
+]

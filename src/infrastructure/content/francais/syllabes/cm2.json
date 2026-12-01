@@ -1,0 +1,52 @@
+[
+  {
+    "mot": "interdiction",
+    "nbSyllabes": 4,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "phénomène",
+    "nbSyllabes": 3,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "encyclopédie",
+    "nbSyllabes": 5,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "synchronisation",
+    "nbSyllabes": 5,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "extraordinaire",
+    "nbSyllabes": 5,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "constitution",
+    "nbSyllabes": 4,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "bibliothécaire",
+    "nbSyllabes": 4,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "parachutiste",
+    "nbSyllabes": 4,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "architecture",
+    "nbSyllabes": 4,
+    "niveau": "CM2"
+  },
+  {
+    "mot": "incroyablement",
+    "nbSyllabes": 5,
+    "niveau": "CM2"
+  }
+]

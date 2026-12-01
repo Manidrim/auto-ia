@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Invention de l'écriture",
+    "date": "Vers 3300 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les humains commencent à écrire pour la première fois.",
+    "periode": "Antiquité"
+  },
+  {
+    "name": "Construction des pyramides de Gizeh",
+    "date": "Vers 2560 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les Égyptiens construisent la Grande Pyramide.",
+    "periode": "Antiquité"
+  },
+  {
+    "name": "Fondation de Rome",
+    "date": "753 av. J.-C.",
+    "niveau": "CP",
+    "description": "Selon la légende, Romulus fonde Rome.",
+    "periode": "Antiquité"
+  },
+  {
+    "name": "Bataille de Marathon",
+    "date": "490 av. J.-C.",
+    "niveau": "CP",
+    "description": "Les Grecs battent les Perses lors d'une bataille célèbre.",
+    "periode": "Antiquité"
+  }
+]

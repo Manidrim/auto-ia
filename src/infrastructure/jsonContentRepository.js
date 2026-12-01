@@ -7,20 +7,20 @@ const DEFAULT_REGISTRY = {
 };
 
 /**
- * Adaptateur : lit les fichiers JSON embarqués, organisés par matière et sujet.
+ * Adaptateur : lit les fichiers JSON embarqués, organisés par matière, sujet et niveau.
  * Remplacer cet adaptateur par un adaptateur API/BDD ne change rien au domaine :
  * il suffit de fournir une autre implémentation du port ContentRepository.
  *
- * @param {Object} registry - registre des matières, ex. { histoire: { periodes: [...] }, francais: { syllabes: [...] } }
+ * @param {Object} registry - registre des matières, ex. { histoire: { periodes: { CP: [...] } }, francais: { syllabes: { CP: [...] } } }
  * @returns {import("../application/ports.js").ContentRepository}
  */
 export function createJsonContentRepository(registry = DEFAULT_REGISTRY) {
   return {
-    listEntries(matiere, sujet) {
-      const entries = registry[matiere]?.[sujet];
+    listEntries(matiere, sujet, niveau) {
+      const entries = registry[matiere]?.[sujet]?.[niveau];
       if (!entries) {
         throw new Error(
-          `Aucune entrée pour la matière ${matiere} et le sujet ${sujet}`,
+          `Aucune entrée pour la matière ${matiere}, le sujet ${sujet} et le niveau ${niveau}`,
         );
       }
       return entries;

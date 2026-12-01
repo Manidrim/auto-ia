@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Quelle période a duré le plus longtemps ?",
+    "answer": "Préhistoire",
+    "niveau": "CM2",
+    "periode": "Préhistoire"
+  },
+  {
+    "question": "Quelle période a vu la fin de la monarchie absolue en France ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM2",
+    "periode": "Époque contemporaine"
+  },
+  {
+    "question": "Quelle période a vu la construction de l'Union européenne ?",
+    "answer": "Époque contemporaine",
+    "niveau": "CM2",
+    "periode": "Époque contemporaine"
+  }
+]

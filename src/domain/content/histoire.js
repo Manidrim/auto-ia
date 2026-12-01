@@ -89,7 +89,7 @@ export function makeHistoryExercise(
       "ContentRepository non fourni pour les matières d'histoire",
     );
   }
-  const entries = content.listEntries(HISTOIRE, sujet);
+  const entries = content.listEntries(HISTOIRE, sujet, niveau.label);
   if (!Array.isArray(entries) || entries.length === 0) {
     throw new Error(`Aucune entrée disponible pour le sujet ${sujet}`);
   }
