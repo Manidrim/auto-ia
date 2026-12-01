@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel changement d'état transforme la glace en eau liquide ?",
+    "answer": "fusion",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel changement d'état transforme l'eau liquide en glace ?",
+    "answer": "solidification",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Comment s'appelle le passage de l'eau liquide à la vapeur ?",
+    "answer": "vaporisation",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel changement d'état transforme la vapeur en eau liquide ?",
+    "answer": "condensation",
+    "niveau": "CE2"
+  },
+  {
+    "question": "Quel changement d'état se produit quand le naphtalène solide passe directement à l'état gazeux ?",
+    "answer": "sublimation",
+    "niveau": "CE2"
+  }
+]

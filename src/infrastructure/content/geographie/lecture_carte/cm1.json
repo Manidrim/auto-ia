@@ -17,6 +17,7 @@
   {
     "question": "Quel océan borde l'Australie à l'ouest ?",
     "answer": "océan Indien",
+    "acceptedAnswers": ["Indien"],
     "niveau": "CM1"
   }
 ]

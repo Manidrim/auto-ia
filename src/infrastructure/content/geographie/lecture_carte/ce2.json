@@ -2,6 +2,7 @@
   {
     "question": "Quel océan se trouve à l'est de l'Afrique ?",
     "answer": "océan Indien",
+    "acceptedAnswers": ["Indien"],
     "niveau": "CE2"
   },
   {

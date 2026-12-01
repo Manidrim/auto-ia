@@ -11,6 +11,8 @@ import {
   CONTINENTS_OCEANS,
   REPERES_GEOGRAPHIQUES,
   LECTURE_CARTE,
+  ETATS_MATIERE,
+  CHANGEMENTS_ETAT,
 } from "./matiere.js";
 
 export const NIVEAUX = {
@@ -26,6 +28,8 @@ export const NIVEAUX = {
       CONTINENTS_OCEANS,
       REPERES_GEOGRAPHIQUES,
       LECTURE_CARTE,
+      ETATS_MATIERE,
+      CHANGEMENTS_ETAT,
     ],
   },
   CE1: {
@@ -42,6 +46,8 @@ export const NIVEAUX = {
       CONTINENTS_OCEANS,
       REPERES_GEOGRAPHIQUES,
       LECTURE_CARTE,
+      ETATS_MATIERE,
+      CHANGEMENTS_ETAT,
     ],
   },
   CE2: {
@@ -61,6 +67,8 @@ export const NIVEAUX = {
       CONTINENTS_OCEANS,
       REPERES_GEOGRAPHIQUES,
       LECTURE_CARTE,
+      ETATS_MATIERE,
+      CHANGEMENTS_ETAT,
     ],
   },
   CM1: {
@@ -80,6 +88,8 @@ export const NIVEAUX = {
       CONTINENTS_OCEANS,
       REPERES_GEOGRAPHIQUES,
       LECTURE_CARTE,
+      ETATS_MATIERE,
+      CHANGEMENTS_ETAT,
     ],
   },
   CM2: {
@@ -99,6 +109,8 @@ export const NIVEAUX = {
       CONTINENTS_OCEANS,
       REPERES_GEOGRAPHIQUES,
       LECTURE_CARTE,
+      ETATS_MATIERE,
+      CHANGEMENTS_ETAT,
     ],
   },
 };

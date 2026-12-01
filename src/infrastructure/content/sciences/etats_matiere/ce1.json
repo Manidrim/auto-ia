@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel état est la glace ?",
+    "answer": "solide",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quel état est le lait ?",
+    "answer": "liquide",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Quel état est la vapeur d'eau ?",
+    "answer": "gaz",
+    "niveau": "CE1"
+  },
+  {
+    "question": "La pierre est à quel état ?",
+    "answer": "solide",
+    "niveau": "CE1"
+  },
+  {
+    "question": "Le jus d'orange est à quel état ?",
+    "answer": "liquide",
+    "niveau": "CE1"
+  }
+]

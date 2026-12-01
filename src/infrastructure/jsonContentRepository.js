@@ -1,11 +1,13 @@
 import { HISTORY_REGISTRY } from "./content/histoire/index.js";
 import { FRENCH_REGISTRY } from "./content/francais/index.js";
 import { GEOGRAPHY_REGISTRY } from "./content/geographie/index.js";
+import { SCIENCE_REGISTRY } from "./content/sciences/index.js";
 
 const DEFAULT_REGISTRY = {
   histoire: HISTORY_REGISTRY,
   francais: FRENCH_REGISTRY,
   geographie: GEOGRAPHY_REGISTRY,
+  sciences: SCIENCE_REGISTRY,
 };
 
 /**

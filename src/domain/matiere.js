@@ -15,6 +15,12 @@ import {
   GEOGRAPHY_MATIERES,
   makeGeographyExercise,
 } from "./content/geographie.js";
+import {
+  ETATS_MATIERE,
+  CHANGEMENTS_ETAT,
+  SCIENCE_MATIERES,
+  makeScienceExercise,
+} from "./content/sciences.js";
 
 export const ADDITIONS = "additions";
 export const SOUSTRACTIONS = "soustractions";
@@ -25,6 +31,7 @@ export const SYLLABES = "syllabes";
 
 export { PERIODES, DATES, EVENEMENTS, CARACTERISTIQUES };
 export { CONTINENTS_OCEANS, REPERES_GEOGRAPHIQUES, LECTURE_CARTE };
+export { ETATS_MATIERE, CHANGEMENTS_ETAT };
 
 export const MATIERES = {
   [ADDITIONS]: {
@@ -103,5 +110,15 @@ export const MATIERES = {
     label: GEOGRAPHY_MATIERES[LECTURE_CARTE].label,
     generate: (niveau, rand, content) =>
       makeGeographyExercise(LECTURE_CARTE, niveau, rand, content),
+  },
+  [ETATS_MATIERE]: {
+    label: SCIENCE_MATIERES[ETATS_MATIERE].label,
+    generate: (niveau, rand, content) =>
+      makeScienceExercise(ETATS_MATIERE, niveau, rand, content),
+  },
+  [CHANGEMENTS_ETAT]: {
+    label: SCIENCE_MATIERES[CHANGEMENTS_ETAT].label,
+    generate: (niveau, rand, content) =>
+      makeScienceExercise(CHANGEMENTS_ETAT, niveau, rand, content),
   },
 };

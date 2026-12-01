@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quel état est la glace ?",
+    "answer": "solide",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel état est l'eau du robinet ?",
+    "answer": "liquide",
+    "niveau": "CP"
+  },
+  {
+    "question": "Quel état est l'air que nous respirons ?",
+    "answer": "gaz",
+    "niveau": "CP"
+  },
+  {
+    "question": "Cite un exemple de solide.",
+    "answer": "glace",
+    "niveau": "CP"
+  },
+  {
+    "question": "Cite un exemple de liquide.",
+    "answer": "eau",
+    "niveau": "CP"
+  }
+]
