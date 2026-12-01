@@ -4,11 +4,24 @@ export const TOTAL_QUESTIONS = 10;
 export const POINTS_CORRECT = 10;
 export const POINTS_INCORRECT = -5;
 
+function normalize(str) {
+  return String(str)
+    .trim()
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
 export function isCorrect(exercise, value) {
   if (typeof value === "string" && value.trim() === "") return false;
-  return typeof exercise.answer === "number"
-    ? Number(value) === exercise.answer
-    : value.trim() === String(exercise.answer);
+  if (typeof exercise.answer === "number") {
+    return Number(value) === exercise.answer;
+  }
+  const accepted = Array.isArray(exercise.acceptedAnswers)
+    ? [exercise.answer, ...exercise.acceptedAnswers]
+    : [exercise.answer];
+  const normalizedValue = normalize(value);
+  return accepted.some((a) => normalize(a) === normalizedValue);
 }
 
 export function createSession({

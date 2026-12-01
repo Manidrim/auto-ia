@@ -69,13 +69,14 @@ function entryMatchesNiveau(entry, sujet, niveauLabel) {
 }
 
 function toExercise(sujet, entry) {
+  const base = { acceptedAnswers: entry.acceptedAnswers };
   if (sujet === PERIODES || sujet === DATES) {
-    return { question: entry.name, answer: entry.date };
+    return { question: entry.name, answer: entry.date, ...base };
   }
   if (sujet === EVENEMENTS) {
-    return { question: entry.description, answer: entry.date };
+    return { question: entry.description, answer: entry.date, ...base };
   }
-  return { question: entry.question, answer: entry.answer };
+  return { question: entry.question, answer: entry.answer, ...base };
 }
 
 export function makeHistoryExercise(

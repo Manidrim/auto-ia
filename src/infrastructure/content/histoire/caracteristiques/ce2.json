@@ -2,6 +2,7 @@
   {
     "question": "Quelle période a vu la Révolution française ?",
     "answer": "Époque contemporaine",
+    "acceptedAnswers": ["contemporaine", "époque contemporaine"],
     "niveau": "CE2",
     "periode": "Époque contemporaine"
   }
